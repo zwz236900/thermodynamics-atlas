@@ -1,0 +1,294 @@
+{
+  "checks": [
+    {
+      "name": "Timeline has 10 events",
+      "pass": true
+    },
+    {
+      "name": "Event 1 changes heading",
+      "pass": true
+    },
+    {
+      "name": "Event 1 opens reading",
+      "pass": true
+    },
+    {
+      "name": "Event 2 changes heading",
+      "pass": true
+    },
+    {
+      "name": "Event 2 opens reading",
+      "pass": true
+    },
+    {
+      "name": "Event 3 changes heading",
+      "pass": true
+    },
+    {
+      "name": "Event 3 opens reading",
+      "pass": true
+    },
+    {
+      "name": "Event 4 changes heading",
+      "pass": true
+    },
+    {
+      "name": "Event 4 opens reading",
+      "pass": true
+    },
+    {
+      "name": "Event 5 changes heading",
+      "pass": true
+    },
+    {
+      "name": "Event 5 opens reading",
+      "pass": true
+    },
+    {
+      "name": "Event 6 changes heading",
+      "pass": true
+    },
+    {
+      "name": "Event 6 opens reading",
+      "pass": true
+    },
+    {
+      "name": "Event 7 changes heading",
+      "pass": true
+    },
+    {
+      "name": "Event 7 opens reading",
+      "pass": true
+    },
+    {
+      "name": "Event 8 changes heading",
+      "pass": true
+    },
+    {
+      "name": "Event 8 opens reading",
+      "pass": true
+    },
+    {
+      "name": "Event 9 changes heading",
+      "pass": true
+    },
+    {
+      "name": "Event 9 opens reading",
+      "pass": true
+    },
+    {
+      "name": "Event 10 changes heading",
+      "pass": true
+    },
+    {
+      "name": "Event 10 opens reading",
+      "pass": true
+    },
+    {
+      "name": "Last event disables next",
+      "pass": true
+    },
+    {
+      "name": "Carnot 800/400K = 50%",
+      "pass": true
+    },
+    {
+      "name": "Cold temperature remains below hot",
+      "pass": true
+    },
+    {
+      "name": "Carnot near equal temperatures",
+      "pass": true
+    },
+    {
+      "name": "Joule work Mgh=392.4 J",
+      "pass": true
+    },
+    {
+      "name": "Joule water rise = 0.94°C",
+      "pass": true
+    },
+    {
+      "name": "Joule reset",
+      "pass": true
+    },
+    {
+      "name": "Thermal equilibrium conserves energy",
+      "pass": true
+    },
+    {
+      "name": "Thermal total entropy 0.83 J/K",
+      "pass": true
+    },
+    {
+      "name": "Tabs support keyboard navigation",
+      "pass": true
+    },
+    {
+      "name": "Person carnot opens",
+      "pass": true
+    },
+    {
+      "name": "Person joule opens",
+      "pass": true
+    },
+    {
+      "name": "Person clausius opens",
+      "pass": true
+    },
+    {
+      "name": "Person clapeyron opens",
+      "pass": true
+    },
+    {
+      "name": "Person kelvin opens",
+      "pass": true
+    },
+    {
+      "name": "Sources available",
+      "pass": true
+    },
+    {
+      "name": "Law 1 expands",
+      "pass": true
+    },
+    {
+      "name": "Law 2 expands",
+      "pass": true
+    },
+    {
+      "name": "Law 3 expands",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow at 1440",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1425,
+        "brokenImages": []
+      }
+    },
+    {
+      "name": "Images load at 1440",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "No horizontal overflow at 1024",
+      "pass": true,
+      "details": {
+        "viewport": 1024,
+        "scroll": 1009,
+        "brokenImages": []
+      }
+    },
+    {
+      "name": "Images load at 1024",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "No horizontal overflow at 768",
+      "pass": true,
+      "details": {
+        "viewport": 768,
+        "scroll": 753,
+        "brokenImages": []
+      }
+    },
+    {
+      "name": "Images load at 768",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "No horizontal overflow at 600",
+      "pass": true,
+      "details": {
+        "viewport": 600,
+        "scroll": 585,
+        "brokenImages": []
+      }
+    },
+    {
+      "name": "Images load at 600",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "No horizontal overflow at 390",
+      "pass": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 375,
+        "brokenImages": []
+      }
+    },
+    {
+      "name": "Images load at 390",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "No horizontal overflow at 375",
+      "pass": true,
+      "details": {
+        "viewport": 375,
+        "scroll": 360,
+        "brokenImages": []
+      }
+    },
+    {
+      "name": "Images load at 375",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Mobile menu opens",
+      "pass": true
+    },
+    {
+      "name": "Mobile menu closes",
+      "pass": true
+    },
+    {
+      "name": "Landscape no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Direct local file works",
+      "pass": true
+    },
+    {
+      "name": "Local file experiment works",
+      "pass": true
+    },
+    {
+      "name": "Joule animation disables start while running",
+      "pass": true
+    },
+    {
+      "name": "Joule animation reaches correct final value",
+      "pass": true
+    },
+    {
+      "name": "Joule reset cancels animation",
+      "pass": true
+    },
+    {
+      "name": "Thermal animation reaches equilibrium",
+      "pass": true
+    },
+    {
+      "name": "Tab change cancels running experiment",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "errors": []
+}
