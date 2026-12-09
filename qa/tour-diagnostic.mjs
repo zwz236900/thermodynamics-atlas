@@ -1,0 +1,12 @@
+import {createRequire} from 'node:module';
+const require=createRequire('C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1116-1220-0_26.1116.1220.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules/package.json');
+const {chromium}=require('playwright');
+const browser=await chromium.connectOverCDP('http://127.0.0.1:65423');
+const context=await browser.newContext({viewport:{width:1440,height:1000}}),page=await context.newPage();
+await page.goto('http://127.0.0.1:4186/');
+await page.locator('#history-carousel').scrollIntoViewIfNeeded();
+await page.locator('#carousel-play').click();await page.mouse.move(0,0);await page.waitForTimeout(500);
+console.log(await page.evaluate(()=>{const el=document.querySelector('#history-carousel'),r=el.getBoundingClientRect();return {state:el.dataset,rect:{x:r.x,y:r.y,height:r.height},hover:el.matches(':hover'),hidden:document.hidden};}));
+await page.waitForTimeout(7800);
+console.log(await page.evaluate(()=>({state:document.querySelector('#history-carousel').dataset,index:document.querySelector('[data-event][aria-pressed=true]').dataset.event})));
+await context.close();await browser.close();

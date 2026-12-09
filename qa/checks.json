@@ -85,7 +85,19 @@
       "pass": true
     },
     {
-      "name": "Last event disables next",
+      "name": "Carousel wraps last to first",
+      "pass": true
+    },
+    {
+      "name": "Carousel wraps first to last",
+      "pass": true
+    },
+    {
+      "name": "Only active slide is available to keyboard",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion disables automatic tour",
       "pass": true
     },
     {
@@ -262,6 +274,62 @@
     },
     {
       "name": "Local file experiment works",
+      "pass": true
+    },
+    {
+      "name": "Animated slide transition ends with one active slide",
+      "pass": true
+    },
+    {
+      "name": "Carousel dots jump directly",
+      "pass": true
+    },
+    {
+      "name": "Carousel arrows support keyboard",
+      "pass": true
+    },
+    {
+      "name": "Carousel Home goes to first",
+      "pass": true
+    },
+    {
+      "name": "Carousel End goes to last",
+      "pass": true
+    },
+    {
+      "name": "Automatic tour advances and wraps",
+      "pass": true
+    },
+    {
+      "name": "Hover pauses tour",
+      "pass": true
+    },
+    {
+      "name": "Offscreen carousel pauses tour",
+      "pass": true
+    },
+    {
+      "name": "Visible carousel resumes tour",
+      "pass": true
+    },
+    {
+      "name": "Changing motion preference stops tour",
+      "pass": true
+    },
+    {
+      "name": "Keyboard focus stops tour",
+      "pass": true
+    },
+    {
+      "name": "Reading pauses and stops automatic tour",
+      "pass": true
+    },
+    {
+      "name": "Touch swipe advances carousel",
+      "pass": true
+    },
+    {
+      "name": "Rapid carousel actions settle correctly",
       "pass": true
     },
     {

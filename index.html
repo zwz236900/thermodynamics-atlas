@@ -8,6 +8,7 @@
   <title>热的来路 · 热力学思想探索馆</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="depth.css">
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -21,30 +22,63 @@
   <main id="main">
     <section class="hero wrap" id="top">
       <div class="hero-copy"><div class="eyebrow"><span class="tiny-dot"></span> 科学思想探索馆 <span class="eyebrow-divider">/</span> VOL. 01</div><h1>热，如何<br>成为<span class="title-emphasis">动力？<svg viewBox="0 0 270 17" aria-hidden="true"><path d="M3 12Q118-3 265 7M17 16Q143 5 248 12"/></svg></span></h1><p class="hero-deck">从一门发烫的火炮，到改变世界的定律。<br>沿着实验、争论与不被理解的洞见，<br class="desktop-break">重新走一遍热力学的来路。</p><div class="hero-buttons"><a class="primary-button" href="#timeline">走进这段历史 <span aria-hidden="true">↘</span></a><a class="secondary-button" href="#laboratory"><span class="play-icon" aria-hidden="true">▷</span> 亲手做个实验</a></div><div class="hero-note"><span class="note-line"></span>理论的编号，是逻辑的顺序；<br>思想的诞生，却走过另一条路。</div></div>
-      <div class="hero-art" role="img" aria-label="概念性热机示意：高温热源输入热量，活塞带动飞轮做功，部分热量流向低温热源。">
-        <div class="diagram-label top-label">FIG. 01 <span>HEAT INTO MOTION</span></div>
-        <svg class="engine-drawing" viewBox="0 0 600 490" aria-hidden="true">
-          <defs><pattern id="draftGrid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#a5aaa1" opacity=".42"/></pattern><linearGradient id="cylinderShade" x1="0" x2="1"><stop stop-color="#d9d5c6"/><stop offset=".45" stop-color="#f2efe4"/><stop offset="1" stop-color="#d9d5c6"/></linearGradient><marker id="arrowHot" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#bc693d" stroke-width="1.2"/></marker><marker id="arrowCold" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#537e77" stroke-width="1.2"/></marker></defs>
-          <rect x="20" y="30" width="560" height="430" fill="url(#draftGrid)"/>
-          <circle cx="310" cy="244" r="179" fill="none" stroke="#deddd3"/><circle cx="310" cy="244" r="191" fill="none" stroke="#deddd3" stroke-dasharray="2 7"/>
-          <path d="M62 400H546M164 396V302M437 396V302" fill="none" stroke="#536456" stroke-width="1.4"/><path d="M152 400L164 377L177 400M422 400L437 375L452 400" fill="#e1e3d8" stroke="#536456" stroke-width="1.2"/>
-          <path d="M375 256H486V293H375Z" fill="url(#cylinderShade)" stroke="#354c40" stroke-width="1.7"/><path d="M389 251V298M478 251V298" stroke="#354c40" stroke-width="2"/><path d="M400 261V288M411 261V288M422 261V288M433 261V288M444 261V288M455 261V288M466 261V288" stroke="#c9c7b8"/>
-          <rect x="375" y="267" width="72" height="15" fill="#b7bfaf" stroke="#354c40"/><path d="M351 274H413" stroke="#354c40" stroke-width="5"/><path d="M351 274L292 244" stroke="#64715e" stroke-width="7"/>
-          <g class="hero-wheel" style="transform-origin:278px 244px"><circle cx="278" cy="244" r="115" fill="#ecece1" fill-opacity=".6" stroke="#304e3d" stroke-width="9"/><circle cx="278" cy="244" r="105" fill="none" stroke="#9aa28d" stroke-width="2"/><g stroke="#50664d" stroke-width="10"><path d="M278 139V349M187 192L369 296M187 296L369 192"/></g><circle cx="278" cy="244" r="21" fill="#b9aa7c" stroke="#304e3d" stroke-width="2"/><circle cx="278" cy="244" r="7" fill="#304e3d"/></g>
-          <path d="M476 251V180H449V149" fill="none" stroke="#bc693d" stroke-width="3"/><path d="M456 198V171" fill="none" stroke="#bc693d" stroke-width="1.4" marker-end="url(#arrowHot)" transform="rotate(180 456 184)"/>
-          <rect x="407" y="107" width="83" height="39" rx="3" fill="#ede1d0" stroke="#bc693d"/><path d="M418 127Q425 114 432 127T446 127T460 127T474 127" fill="none" stroke="#bc693d" stroke-width="1.5"/>
-          <path d="M484 294V332H518V355" fill="none" stroke="#537e77" stroke-width="3"/><path d="M507 320V345" stroke="#537e77" stroke-width="1.4" marker-end="url(#arrowCold)"/>
-          <rect x="478" y="356" width="80" height="31" rx="3" fill="#dde7e0" stroke="#537e77"/><path d="M492 372H542" stroke="#537e77" stroke-width="1.5"/>
-          <path d="M191 341L150 367H76" fill="none" stroke="#7e8775" stroke-width="1"/><circle cx="191" cy="341" r="3" fill="#7e8775"/>
-          <text x="72" y="385" class="svg-small">运动 / MOTION</text><text x="407" y="94" class="svg-hot">高温热源 Qₕ</text><text x="477" y="413" class="svg-cold">低温热源 Q꜀</text>
-          <path d="M169 205A116 116 0 0 1 211 148" fill="none" stroke="#bc693d" stroke-width="2" marker-end="url(#arrowHot)"/>
-        </svg>
-        <div class="hero-art-caption"><span>Q<sub>h</sub> = W + Q<sub>c</sub></span><span>热量的去向，藏着两条定律。</span></div><div class="art-stamp">THE QUESTION<br><strong>1824</strong><span>始于卡诺的追问</span></div>
+      <div class="hero-art" role="img" aria-label="立体热机概念模型：厚重飞轮、金属气缸与活塞架设在底座上，高温热源输入热量，部分转化为功，其余排向低温热源。">
+        <div class="exhibit-backplate" aria-hidden="true"></div><div class="exhibit-paper" aria-hidden="true"><span>ENGINE STUDY / 01</span><i></i><i></i></div>
+        <div class="exhibit-surface">
+          <div class="diagram-label top-label">FIG. 01 <span>HEAT INTO MOTION</span></div>
+          <svg class="engine-drawing" viewBox="0 0 640 520" aria-hidden="true">
+            <defs>
+              <pattern id="draftGrid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="#8d9b85" opacity=".35"/></pattern>
+              <linearGradient id="metalRim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#85967b"/><stop offset=".2" stop-color="#526e52"/><stop offset=".6" stop-color="#1c3e30"/><stop offset="1" stop-color="#6b8164"/></linearGradient>
+              <linearGradient id="metalCylinder" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c5ccb5"/><stop offset=".23" stop-color="#f1f0dd"/><stop offset=".48" stop-color="#c2c9ac"/><stop offset=".82" stop-color="#6e876b"/><stop offset="1" stop-color="#476449"/></linearGradient>
+              <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1ddb0"/><stop offset=".45" stop-color="#c4a26a"/><stop offset="1" stop-color="#8d6e3b"/></linearGradient>
+              <linearGradient id="baseTop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d4d8bd"/><stop offset="1" stop-color="#929e7a"/></linearGradient>
+              <radialGradient id="machineShadow"><stop stop-color="#223b2a" stop-opacity=".3"/><stop offset="1" stop-color="#223b2a" stop-opacity="0"/></radialGradient>
+              <filter id="floorBlur"><feGaussianBlur stdDeviation="7"/></filter>
+              <g id="wheelSpokes"><path d="M0-105V105M-91-52.5L91 52.5M-91 52.5L91-52.5" stroke-linecap="round"/></g>
+            </defs>
+            <rect x="18" y="27" width="604" height="449" fill="url(#draftGrid)"/>
+            <ellipse cx="333" cy="429" rx="252" ry="45" fill="url(#machineShadow)" filter="url(#floorBlur)"/>
+            <g class="engine-base"><path d="M80 365L402 305L567 376L241 442Z" fill="url(#baseTop)" stroke="#7c8b69"/><path d="M80 365L241 442V460L80 383Z" fill="#586e4d"/><path d="M241 442L567 376V394L241 460Z" fill="#36503b"/><path d="M83 365L242 440L563 376" fill="none" stroke="#edf0d5" stroke-width="1.5"/><path d="M135 374L379 328L506 382L261 428Z" fill="#7c906b" fill-opacity=".35" stroke="#c4ccab"/>
+              <g fill="url(#brass)" stroke="#8d906c" stroke-width=".6"><ellipse cx="113" cy="367" rx="5" ry="2.8"/><ellipse cx="246" cy="433" rx="5" ry="2.8"/><ellipse cx="530" cy="379" rx="5" ry="2.8"/><ellipse cx="403" cy="320" rx="5" ry="2.8"/></g>
+            </g>
+            <path d="M353 256L335 345L370 361L389 353L377 252Z" fill="#526d51" stroke="#35563c"/><path d="M353 256L335 345L352 351L369 258Z" fill="#819473"/><path d="M327 345L350 335L391 354L368 365Z" fill="#9cab89" stroke="#526d51"/>
+            <path d="M213 263L185 374L222 393L247 385L238 258Z" fill="#35533c" stroke="#274c36"/><path d="M213 263L185 374L205 381L229 261Z" fill="#748b65"/><path d="M176 374L205 363L251 385L222 399Z" fill="#9cab89" stroke="#526d51"/>
+            <path d="M435 294L429 348L463 362L478 354L470 282Z" fill="#536c4c"/><path d="M428 348L449 342L484 355L464 365Z" fill="#a0ad89" stroke="#617855"/>
+            <path d="M414 264L514 245L514 302L414 321Z" fill="url(#metalCylinder)" stroke="#526f4d" stroke-width="1.5"/>
+            <ellipse cx="514" cy="274" rx="17" ry="28.5" fill="url(#metalCylinder)" stroke="#526f4d" stroke-width="1.5"/>
+            <ellipse cx="414" cy="292" rx="17" ry="28.5" fill="#78906b" stroke="#3f6344" stroke-width="2"/>
+            <ellipse cx="414" cy="292" rx="11" ry="20" fill="#b4c0a1" stroke="#426044"/>
+            <path d="M429 264L429 317M497 249L497 305" stroke="#446346" stroke-width="5"/>
+            <path d="M432 263L432 317M500 249L500 305" stroke="#d3dcc0" stroke-width="1.2"/>
+            <path d="M414 292L360 302L319 266L240 256" fill="none" stroke="#294d37" stroke-width="11" stroke-linejoin="round"/><path d="M414 289L360 299L319 263L240 253" fill="none" stroke="#b4bc96" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M239 254L352 234" stroke="#49613e" stroke-width="16"/><path d="M239 249L352 229" stroke="#a6b18b" stroke-width="4"/>
+            <g transform="translate(251 244) skewY(-9) scale(.86 1)"><circle r="114" fill="none" stroke="#244631" stroke-width="20"/><circle r="113" fill="none" stroke="#9caa88" stroke-width="1"/><g class="depth-wheel-spin"><use href="#wheelSpokes" stroke="#304f38" stroke-width="15"/></g></g>
+            <g transform="translate(232 256) skewY(-9) scale(.86 1)"><circle r="114" fill="none" stroke="url(#metalRim)" stroke-width="19"/><circle r="121.5" fill="none" stroke="#b7c3a0" stroke-width="1.5"/><circle r="105" fill="none" stroke="#8c9e78" stroke-width="2"/><g class="depth-wheel-spin"><use href="#wheelSpokes" stroke="#54714c" stroke-width="12"/><use href="#wheelSpokes" stroke="#a1b28b" stroke-width="2" transform="translate(-2 -2)"/></g><circle r="23" fill="url(#brass)" stroke="#506548" stroke-width="2"/><circle r="11" fill="#476442" stroke="#ebd4a4"/><circle cx="-2" cy="-2" r="4" fill="#adc09b"/></g>
+            <g fill="none" stroke-linecap="round"><path d="M483 249V198L463 188V148" stroke="#9e643d" stroke-width="10"/><path d="M480 247V199L460 189V149" stroke="#dfb280" stroke-width="3"/><path d="M519 292L545 305V337" stroke="#62876e" stroke-width="8"/><path d="M517 291L542 306V336" stroke="#a6c5aa" stroke-width="2"/></g>
+            <g><path d="M425 102L478 92L501 103L448 114Z" fill="#eed4a5" stroke="#c79c66"/><path d="M425 102L448 114V150L425 138Z" fill="#ad7b4a"/><path d="M448 114L501 103V139L448 150Z" fill="#cfaa73"/><path d="M460 133L467 123L474 131L481 121L488 129" fill="none" stroke="#795630" stroke-width="1.5"/></g>
+            <g><path d="M520 336L554 330L571 338L537 345Z" fill="#c8dbca" stroke="#739780"/><path d="M520 336L537 345V368L520 360Z" fill="#6e9680"/><path d="M537 345L571 338V361L537 368Z" fill="#9fbeaa"/><path d="M543 355L565 351" stroke="#4e7562" stroke-width="1.5"/></g>
+            <g fill="none" stroke="#89967a" stroke-width="1"><path d="M139 184L98 141H53"/><path d="M414 308L416 372L391 388"/><path d="M559 366L584 384V407"/></g>
+            <circle cx="139" cy="184" r="3" fill="#7c8f6d"/><circle cx="414" cy="308" r="3" fill="#7c8f6d"/>
+            <text x="49" y="128" class="svg-small">01 / 飞轮</text><text x="298" y="393" class="svg-small">02 / 活塞与气缸</text><text x="427" y="80" class="svg-hot">高温热源 Qₕ</text><text x="520" y="424" class="svg-cold">低温热源 Q꜀</text>
+            <path d="M279 414L365 397L365 414L279 432Z" fill="url(#brass)" stroke="#9f8c59"/><text x="291" y="426" font-size="7" fill="#4c5138" font-family="Consolas,monospace" transform="rotate(-11 291 426)">HEAT ENGINE / 1824</text>
+          </svg>
+          <div class="hero-art-caption"><span>Q<sub>h</sub> = W + Q<sub>c</sub></span><span>热量的去向，藏着两条定律。</span></div>
+          <div class="exhibit-corner corner-tl" aria-hidden="true"></div><div class="exhibit-corner corner-br" aria-hidden="true"></div>
+        </div>
+        <div class="exhibit-ticket"><span class="tiny-dot"></span><span>一台机器的背后<br><strong>是一整个理论的诞生</strong></span><span class="ticket-number">01</span></div>
       </div>
       <div class="hero-bottom"><span>一场跨越百年的认知转变</span><div><span>1798</span><span class="year-line"></span><span>1930s</span></div><a href="#timeline" aria-label="向下阅读思想时间线">向下探索 <span aria-hidden="true">↓</span></a></div>
     </section>
 
-    <section class="timeline-section section-space" id="timeline"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">01 <span class="eyebrow-divider">/</span> A HISTORY OF IDEAS</div><h2>定律之前，先有问题。</h2></div><p>科学并非沿着编号向前。<br>每一个答案，都从一次对旧解释的怀疑开始。</p></div><div class="timeline-toolbar"><span class="small-label">选择一个历史时刻</span><div class="timeline-arrows"><button id="event-prev" class="circle-button" aria-label="上一个历史时刻">←</button><button id="event-next" class="circle-button" aria-label="下一个历史时刻">→</button></div></div><div class="timeline-track" id="timeline-track" role="group" aria-label="历史事件选择"></div><article class="event-panel" id="event-panel" aria-labelledby="event-title"></article><div class="timeline-bottom"><span><span class="tiny-dot"></span> 点击年份，沿着证据前行</span><span id="event-count">01 / 10</span></div></div></section>
+    <section class="timeline-section section-space" id="timeline"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">01 <span class="eyebrow-divider">/</span> A HISTORY OF IDEAS</div><h2>定律之前，先有问题。</h2></div><p>科学并非沿着编号向前。<br>每一个答案，都从一次对旧解释的怀疑开始。</p></div>
+      <div class="history-carousel" id="history-carousel" role="region" aria-roledescription="轮播" aria-label="热力学思想史">
+        <div class="timeline-toolbar"><span class="small-label">十个时刻，一条思想的来路</span><div class="timeline-arrows"><button id="carousel-play" class="carousel-play" aria-label="开始自动轮播" aria-pressed="false"><span class="carousel-play-icon" aria-hidden="true">▷</span><span id="carousel-play-label">自动漫游</span></button><button id="event-prev" class="circle-button" aria-label="上一个历史时刻">←</button><button id="event-next" class="circle-button" aria-label="下一个历史时刻">→</button></div></div>
+        <div class="timeline-track" id="timeline-track" role="group" aria-label="历史事件选择"></div>
+        <div class="carousel-stage" id="carousel-stage"><div class="carousel-platform" aria-hidden="true"></div><div class="carousel-deck" id="carousel-deck" aria-live="polite"></div></div>
+        <div class="timeline-bottom"><span class="carousel-hint"><span class="tiny-dot"></span><span id="carousel-status">左右翻阅，让思想接着向前</span></span><div class="carousel-dots" id="carousel-dots" role="group" aria-label="跳转历史展卡"></div><span id="event-count" aria-live="polite" aria-atomic="true">第 1 个时刻，共 10 个</span></div>
+      </div>
+    </div></section>
 
     <section class="section-space lab-section" id="laboratory"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">02 <span class="eyebrow-divider">/</span> THE LITTLE LABORATORY</div><h2>让规律，在指尖发生。</h2></div><p>改变一个条件，观察一个结果。<br>从“听说过”，走向“我理解了”。</p></div><div class="lab-shell"><div class="lab-tabs" role="tablist" aria-label="选择热力学实验"><button role="tab" id="tab-engine" aria-controls="panel-engine" aria-selected="true" tabindex="0" data-lab="engine"><span>01</span> 热机的效率极限</button><button role="tab" id="tab-joule" aria-controls="panel-joule" aria-selected="false" tabindex="-1" data-lab="joule"><span>02</span> 焦耳的功与热</button><button role="tab" id="tab-equilibrium" aria-controls="panel-equilibrium" aria-selected="false" tabindex="-1" data-lab="equilibrium"><span>03</span> 热流的方向</button></div>
       <div id="panel-engine" class="lab-panel" role="tabpanel" aria-labelledby="tab-engine"><div class="lab-controls"><span class="lab-kicker">CARNOT ENGINE / 理想可逆热机</span><h3>温差越大，<br>效率就越高吗？</h3><p>在两个恒温热源之间，效率的理论上限只由两者的绝对温度决定。</p><div class="range-group"><label for="hot-temperature">高温热源 <output id="hot-output" for="hot-temperature">600 K</output></label><input id="hot-temperature" type="range" min="400" max="1000" step="10" value="600"><div class="range-limits"><span>400 K</span><span>1000 K</span></div></div><div class="range-group"><label for="cold-temperature">低温热源 <output id="cold-output" for="cold-temperature">300 K</output></label><input id="cold-temperature" type="range" min="200" max="590" step="10" value="300"><div class="range-limits"><span>200 K</span><span id="cold-limit">590 K</span></div></div><p class="lab-condition">条件：恒温热源 · 可逆循环 · 温度单位 K<br>实际热机的效率低于这一上限。</p></div><div class="lab-visual"><div class="lab-result"><span>理论最高效率</span><strong><span id="efficiency">50</span><small>%</small></strong><span class="result-formula">η<sub>max</sub> = 1 − T<sub>c</sub> / T<sub>h</sub></span></div><div class="energy-flow"><div class="reservoir hot"><span>高温热源</span><strong id="hot-visual">600 K</strong></div><div class="flow-input"><span>吸热 Q<sub>h</sub> = 100 J</span><i></i></div><div class="engine-node"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="23"/><circle cx="30" cy="30" r="7"/><path d="M30 7V23M30 37V53M7 30H23M37 30H53M14 14L25 25M35 35L46 46M14 46L25 35M35 25L46 14"/></svg><span>理想热机</span></div><div class="work-branch"><i></i><span>输出功 W</span><strong id="work-output">50 J</strong></div><div class="flow-output"><i></i><span id="waste-output">放热 Qc = 50 J</span></div><div class="reservoir cold"><span>低温热源</span><strong id="cold-visual">300 K</strong></div></div><div class="energy-bar" aria-label="输入热量在输出功和排出热量之间的分配"><div id="work-bar"></div><div id="waste-bar"></div></div><div class="bar-legend"><span><i class="work-dot"></i> 可转化为功</span><span><i class="waste-dot"></i> 排向低温热源</span></div></div></div>

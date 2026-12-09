@@ -29,6 +29,7 @@ let lastDialogTrigger = null;
 const dialog = $('#reading-dialog');
 
 function openReading(title, eyebrow, html, trigger) {
+  stopTour();
   lastDialogTrigger = trigger || document.activeElement;
   $('#dialog-eyebrow').textContent = eyebrow;
   $('#dialog-content').innerHTML = `<h2>${title}</h2>${html}`;
@@ -45,22 +46,82 @@ dialog.addEventListener('close', () => {
 $('#dialog-close').addEventListener('click', closeReading);
 dialog.addEventListener('click', e => {if(e.target === dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeReading();}});
 
-$('#timeline-track').innerHTML = events.map((event,index) => `<button class="event-button" data-event="${index}" aria-pressed="${index===0}" aria-label="${event.year}，${event.label}"><strong>${event.year}</strong><span>${event.label}</span></button>`).join('');
-function selectEvent(index, scroll = false) {
-  eventIndex = Math.max(0,Math.min(events.length-1,index));
-  const event = events[eventIndex];
-  $$('.event-button').forEach((button,i)=>button.setAttribute('aria-pressed',String(i===eventIndex)));
-  $('#event-prev').disabled = eventIndex === 0;
-  $('#event-next').disabled = eventIndex === events.length-1;
-  $('#event-count').textContent = `${String(eventIndex+1).padStart(2,'0')} / ${events.length}`;
-  $('#event-panel').innerHTML = `<div class="event-copy"><span class="event-tag"><span class="tiny-dot"></span>${event.tag}</span><h3 id="event-title">${event.title}</h3><p>${event.summary}</p><button class="event-read" id="event-read">阅读这个故事 <span aria-hidden="true">↗</span></button></div><div class="event-art"><span class="event-year-watermark" aria-hidden="true">${event.year}</span>${event.image?`<img class="event-portrait" src="assets/${event.image}.webp" alt="" width="270" height="342">`:''}<div class="event-quote">${event.formula?`<span class="event-formula">${event.formula}</span>`:''}${event.quote}<small>${event.caption}</small></div></div>`;
-  $('#event-read').addEventListener('click', e => openReading(event.title, `${event.year} / ${event.label}`,event.paragraphs.map(p=>`<p>${p}</p>`).join(''),e.currentTarget));
-  if(scroll){const b=$(`.event-button[data-event="${eventIndex}"]`),track=$('#timeline-track');track.scrollTo({left:b.offsetLeft-track.offsetLeft-18,behavior:reducedMotion.matches?'auto':'smooth'});}
+const carousel=$('#history-carousel'),deck=$('#carousel-deck');
+const eventVisuals=['friction','engine','diagram','work','energy','heat','balance','entropy','cold','equilibrium'];
+$('#timeline-track').innerHTML=events.map((event,index)=>`<button class="event-button" data-event="${index}" aria-pressed="${index===0}" aria-label="${event.year}，${event.label}"><strong>${event.year}</strong><span>${event.label}</span></button>`).join('');
+$('#carousel-dots').innerHTML=events.map((event,index)=>`<button class="carousel-dot" data-dot="${index}" aria-label="第 ${index+1} 个时刻，${event.year}" aria-pressed="${index===0}"><span></span></button>`).join('');
+deck.innerHTML=events.map((event,index)=>`<article class="event-panel carousel-card" data-slide="${index}" data-visual="${eventVisuals[index]}" role="group" aria-roledescription="展卡" aria-label="${index+1} / ${events.length}，${event.year}，${event.title}" aria-hidden="true" inert><div class="event-copy"><span class="event-tag"><span class="tiny-dot"></span>${event.tag}</span><span class="event-archive-label">ARCHIVE / ${String(index+1).padStart(2,'0')}</span><h3>${event.title}</h3><p>${event.summary}</p><button class="event-read" data-read="${index}">阅读这个故事 <span aria-hidden="true">↗</span></button><div class="card-bottom-line"><span>THOUGHT · EVIDENCE · CHANGE</span><span>${event.year}</span></div></div><div class="event-art"><span class="event-year-watermark" aria-hidden="true">${event.year}</span><div class="event-orbit" aria-hidden="true"></div>${event.image?`<div class="portrait-mount"><img class="event-portrait" src="assets/${event.image}.webp" alt="" width="270" height="342"></div>`:`<div class="idea-object idea-${eventVisuals[index]}" aria-hidden="true"><span></span><span></span><span></span></div>`}<div class="event-quote">${event.formula?`<span class="event-formula">${event.formula}</span>`:''}${event.quote}<small>${event.caption}</small></div><span class="event-art-number" aria-hidden="true">${String(index+1).padStart(2,'0')} / COLLECTION</span></div></article>`).join('');
+
+let tourEnabled=false,tourTimer=0,tourFrame=0,tourInView=false,tourHovered=false;
+const tourDuration=7200;
+const playButton=$('#carousel-play');
+function clearTourClock(){clearTimeout(tourTimer);cancelAnimationFrame(tourFrame);tourTimer=0;tourFrame=0;playButton.style.setProperty('--tour-progress','0');}
+function updateTourControl(){
+  playButton.disabled=reducedMotion.matches;
+  playButton.setAttribute('aria-pressed',String(tourEnabled));
+  playButton.setAttribute('aria-label',reducedMotion.matches?'已启用减少动态效果，请手动翻阅':tourEnabled?'暂停自动轮播':'开始自动轮播');
+  $('#carousel-play-label').textContent=reducedMotion.matches?'手动翻阅':tourEnabled?'暂停漫游':'自动漫游';
+  $('.carousel-play-icon').textContent=tourEnabled?'Ⅱ':'▷';
+  deck.setAttribute('aria-live',tourEnabled?'off':'polite');
+  $('#event-count').setAttribute('aria-live',tourEnabled?'off':'polite');
+  $('#carousel-status').textContent=reducedMotion.matches?'已减少动态效果，点击年份或箭头翻阅':tourEnabled?(tourHovered?'鼠标停留时暂停，移开后继续':'每 7 秒，沿着历史向前一步'):'左右翻阅，让思想接着向前';
 }
-$('#timeline-track').addEventListener('click', e => {const button=e.target.closest('[data-event]');if(button)selectEvent(Number(button.dataset.event),true);});
-$('#event-prev').addEventListener('click',()=>selectEvent(eventIndex-1,true));
-$('#event-next').addEventListener('click',()=>selectEvent(eventIndex+1,true));
-selectEvent(0);
+function scheduleTour(){
+  clearTourClock();updateTourControl();
+  const running=tourEnabled&&tourInView&&!tourHovered&&!document.hidden&&!dialog.open&&!reducedMotion.matches;
+  carousel.dataset.tourState=running?'playing':tourEnabled?'paused':'stopped';
+  carousel.dataset.pauseReason=!tourEnabled?'manual':!tourInView?'offscreen':tourHovered?'hover':document.hidden?'background':dialog.open?'reading':reducedMotion.matches?'reduced-motion':'none';
+  if(!running)return;
+  const started=performance.now();
+  const progress=now=>{playButton.style.setProperty('--tour-progress',String(Math.min((now-started)/tourDuration,1)));tourFrame=requestAnimationFrame(progress);};
+  tourFrame=requestAnimationFrame(progress);
+  tourTimer=setTimeout(()=>{selectEvent(eventIndex+1,true);scheduleTour();},tourDuration);
+}
+function stopTour(){tourEnabled=false;clearTourClock();carousel.dataset.tourState='stopped';updateTourControl();}
+function selectEvent(index,scroll=false){
+  const next=(index+events.length)%events.length;
+  const focusedCard=document.activeElement?.closest('.carousel-card');
+  if(focusedCard&&Number(focusedCard.dataset.slide)!==next)$(`.event-button[data-event="${next}"]`).focus({preventScroll:true});
+  eventIndex=next;
+  const previous=(eventIndex-1+events.length)%events.length,following=(eventIndex+1)%events.length;
+  $$('.carousel-card').forEach((card,i)=>{
+    const active=i===eventIndex;
+    card.dataset.position=active?'active':i===previous?'previous':i===following?'next':'hidden';
+    card.inert=!active;card.setAttribute('aria-hidden',String(!active));
+    card.id=active?'event-panel':`event-card-${i}`;
+    $('h3',card).id=active?'event-title':`event-title-${i}`;
+    $('.event-read',card).id=active?'event-read':`event-read-${i}`;
+  });
+  $$('.event-button').forEach((button,i)=>button.setAttribute('aria-pressed',String(i===eventIndex)));
+  $$('.carousel-dot').forEach((button,i)=>button.setAttribute('aria-pressed',String(i===eventIndex)));
+  $('#event-count').textContent=`${String(eventIndex+1).padStart(2,'0')} / ${events.length}`;
+  $('#event-count').setAttribute('aria-label',`第 ${eventIndex+1} 个时刻，共 ${events.length} 个`);
+  if(scroll){const button=$(`.event-button[data-event="${eventIndex}"]`),track=$('#timeline-track');track.scrollTo({left:button.offsetLeft-track.offsetLeft-track.clientWidth/2+button.clientWidth/2,behavior:reducedMotion.matches?'auto':'smooth'});}
+}
+function browseTo(index){stopTour();selectEvent(index,true);}
+$('#timeline-track').addEventListener('click',e=>{const button=e.target.closest('[data-event]');if(button)browseTo(Number(button.dataset.event));});
+$('#carousel-dots').addEventListener('click',e=>{const button=e.target.closest('[data-dot]');if(button)browseTo(Number(button.dataset.dot));});
+$('#event-prev').addEventListener('click',()=>browseTo(eventIndex-1));
+$('#event-next').addEventListener('click',()=>browseTo(eventIndex+1));
+deck.addEventListener('click',e=>{const button=e.target.closest('[data-read]');if(!button)return;const event=events[Number(button.dataset.read)];openReading(event.title,`${event.year} / ${event.label}`,event.paragraphs.map(p=>`<p>${p}</p>`).join(''),button);});
+playButton.addEventListener('click',()=>{if(reducedMotion.matches)return;tourEnabled=!tourEnabled;scheduleTour();});
+carousel.addEventListener('mouseenter',()=>{tourHovered=true;scheduleTour();});
+carousel.addEventListener('mouseleave',()=>{tourHovered=false;scheduleTour();});
+carousel.addEventListener('focusin',()=>{if(tourEnabled)stopTour();});
+carousel.addEventListener('keydown',e=>{
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key)||e.target.closest('#carousel-play'))return;
+  e.preventDefault();let next=eventIndex;
+  if(e.key==='ArrowLeft')next--;if(e.key==='ArrowRight')next++;if(e.key==='Home')next=0;if(e.key==='End')next=events.length-1;
+  browseTo(next);$(`.event-button[data-event="${eventIndex}"]`).focus({preventScroll:true});
+});
+let touchStart=null;
+$('#carousel-stage').addEventListener('pointerdown',e=>{if(e.pointerType==='touch'&&!e.target.closest('button')){touchStart={x:e.clientX,y:e.clientY};stopTour();}});
+$('#carousel-stage').addEventListener('pointerup',e=>{if(!touchStart)return;const dx=e.clientX-touchStart.x,dy=e.clientY-touchStart.y;touchStart=null;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.5)browseTo(eventIndex+(dx<0?1:-1));});
+$('#carousel-stage').addEventListener('pointercancel',()=>touchStart=null);
+new IntersectionObserver(entries=>{tourInView=entries[0].isIntersecting;scheduleTour();},{threshold:.35}).observe(carousel);
+document.addEventListener('visibilitychange',scheduleTour);
+reducedMotion.addEventListener('change',()=>{if(reducedMotion.matches)stopTour();else scheduleTour();});
+selectEvent(0);updateTourControl();
 
 $$('[data-person]').forEach(button=>button.addEventListener('click',()=>{
   const person=people[button.dataset.person];
