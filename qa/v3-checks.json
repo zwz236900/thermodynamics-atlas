@@ -1,0 +1,270 @@
+{
+  "checks": [
+    {
+      "name": "Default carousel enabled",
+      "pass": true
+    },
+    {
+      "name": "Carousel playing in view",
+      "pass": true
+    },
+    {
+      "name": "Carousel advances",
+      "pass": true
+    },
+    {
+      "name": "Experiment autoplay",
+      "pass": true
+    },
+    {
+      "name": "Joule result 20.94°C",
+      "pass": true
+    },
+    {
+      "name": "Joule W=392.4 J",
+      "pass": true
+    },
+    {
+      "name": "End dwell",
+      "pass": true
+    },
+    {
+      "name": "Automatic second run",
+      "pass": true
+    },
+    {
+      "name": "Manual pause persists",
+      "pass": true
+    },
+    {
+      "name": "Pause persists across tabs",
+      "pass": true
+    },
+    {
+      "name": "Thermal entropy +0.83",
+      "pass": true
+    },
+    {
+      "name": "Thermal energy conserved",
+      "pass": true,
+      "detail": [
+        330.1,
+        329.9
+      ]
+    },
+    {
+      "name": "Carnot efficiency 50%",
+      "pass": true
+    },
+    {
+      "name": "Carnot cycle closes",
+      "pass": true
+    },
+    {
+      "name": "Dynamic chart stays inside axes at extreme temperatures",
+      "pass": true
+    },
+    {
+      "name": "Friction model mounted",
+      "pass": true
+    },
+    {
+      "name": "Offscreen experiments paused",
+      "pass": true
+    },
+    {
+      "name": "Six people",
+      "pass": true
+    },
+    {
+      "name": "carnot detailed story",
+      "pass": true
+    },
+    {
+      "name": "carnot has question",
+      "pass": true
+    },
+    {
+      "name": "joule detailed story",
+      "pass": true
+    },
+    {
+      "name": "joule has question",
+      "pass": true
+    },
+    {
+      "name": "clausius detailed story",
+      "pass": true
+    },
+    {
+      "name": "clausius has question",
+      "pass": true
+    },
+    {
+      "name": "rumford detailed story",
+      "pass": true
+    },
+    {
+      "name": "rumford has question",
+      "pass": true
+    },
+    {
+      "name": "clapeyron detailed story",
+      "pass": true
+    },
+    {
+      "name": "clapeyron has question",
+      "pass": true
+    },
+    {
+      "name": "kelvin detailed story",
+      "pass": true
+    },
+    {
+      "name": "kelvin has question",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 375",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 375/engine",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 375/joule",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 375/equilibrium",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 375/rumford",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 390",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 390/engine",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 390/joule",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 390/equilibrium",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 390/rumford",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 600",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 600/engine",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 600/joule",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 600/equilibrium",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 600/rumford",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 768",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 768/engine",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 768/joule",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 768/equilibrium",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 768/rumford",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 1024",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 1024/engine",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 1024/joule",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 1024/equilibrium",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 1024/rumford",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 1440/engine",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 1440/joule",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 1440/equilibrium",
+      "pass": true
+    },
+    {
+      "name": "Lab fits 1440/rumford",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion carousel disabled",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion experiment paused",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion can inspect result",
+      "pass": true
+    },
+    {
+      "name": "File URL works",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": []
+}

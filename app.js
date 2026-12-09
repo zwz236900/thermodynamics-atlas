@@ -16,13 +16,7 @@ const events = [
   {year:'1930s',label:'回头确认基础',tag:'10 / 逻辑顺序与历史顺序',title:'为什么最后才有“第零”？',summary:'热平衡的传递性早已用于测温，但“第零定律”的命名出现得更晚。编号强调它在逻辑上的基础地位，而不是它被认识的先后。',formula:'A ∼ C，B ∼ C ⇒ A ∼ B',quote:'大厦建起之后，<br>再为地基命名。',caption:'“第零”反映逻辑上的优先性',paragraphs:['如果两个系统分别与第三个系统处于热平衡，它们彼此也处于热平衡。这个传递性使温度可以成为比较不同物体热状态的共同尺度。','温度计之所以能够工作，正是因为它能通过与被测系统达到热平衡来比较温度。热平衡不是“含有相同热量”，也不要求两物体具有相同内能。','“第零定律”的明确命名通常与福勒在 20 世纪 30 年代的工作联系在一起。资料把一个确切年份写成首次提出时间，但不同史述会区分命名、讲授与出版，本页采用年代标注。','至此回看，热力学的历史顺序与逻辑顺序并不相同。先有具体机器和测量问题，后来才逐步形成系统的理论语言。']}
 ];
 
-const people = {
-  carnot:{name:'萨迪·卡诺',english:'SADI CARNOT · 1796—1832',lead:'一个工程问题，打开一整门科学。',paragraphs:['卡诺关心的是一个非常具体、又足够普遍的问题：不管怎样改进蒸汽机，效率是否仍有一个不能超越的上限？','1824 年的著作把具体机器抽象成一般热机，用理想可逆循环寻找共同的限制。他的理论仍以热质说为背景，后来者必须在能量守恒的基础上重新解释这些结果。','卡诺晚年的幸存笔记显示，他开始怀疑热质守恒，并思考热与机械运动之间的转化。这些笔记在他去世多年后才发表。','他的故事提醒我们，科学家的贡献可以包含两个不同层面：抓住一个正确的问题，以及用当时仍不完善的语言给出具有启发性的答案。']},
-  joule:{name:'詹姆斯·焦耳',english:'JAMES PRESCOTT JOULE · 1818—1889',lead:'把“可能相当”，变成可以测量的关系。',paragraphs:['焦耳通过电流生热与机械搅水等多种实验，研究热量与机械功之间的定量关系。不同的实验路径使同一个结论获得了相互支持的证据。','搅水装置把下降重物的势能通过传动送入水中。仔细测量重物下降、机械功与水的温升，就能建立它们之间的数量联系。','这项工作的难点不仅在想法，也在测量：温升很小，散热、摩擦和容器热容都需要考虑。本页实验刻意简化了这些因素，并明确标出假设。','在现代国际单位制中，能量单位焦耳以他的名字命名。热和功都可以用焦耳计量，但它们描述的是能量传递方式，而不是物体内部储存的两种东西。']},
-  clausius:{name:'鲁道夫·克劳修斯',english:'RUDOLF CLAUSIUS · 1822—1888',lead:'在看似矛盾的理论之间，分清问题的层次。',paragraphs:['热功相当表明热与功可以互相转化；卡诺的研究则指出热机的转换能力受限。这两条线索，并不需要彼此否定。','克劳修斯在 1850 年的研究中，把数量的守恒与过程方向的限制区分开来。第一定律和第二定律因此能够在同一套理论中并立。','1865 年，他为熵命名，为可逆过程与不可逆过程提供了新的状态量语言。','“孤立系统总熵不减”的条件尤其重要。局部系统可以通过与外界交换热量或物质而降低自己的熵，必须连同相关环境一起考察总变化。']},
-  clapeyron:{name:'埃米尔·克拉珀龙',english:'ÉMILE CLAPEYRON · 1799—1864',lead:'保存思想，也让思想拥有新的表达方式。',paragraphs:['卡诺的著作最初没有得到广泛关注。1834 年，克拉珀龙用数学与压强—体积图重新表述卡诺的研究，使相关思想更易理解和计算。','图形将一个循环变为可追踪的路径，把做功与面积联系起来。这种工程语言帮助卡诺思想跨越了原著传播的障碍。','开尔文和克劳修斯都通过后来的重述接触过卡诺的思想。因此，这条科学史中的传播环节，并不是可有可无的脚注。']},
-  kelvin:{name:'威廉·汤姆逊（开尔文）',english:'WILLIAM THOMSON · LORD KELVIN · 1824—1907',lead:'接受新证据，也重新建立旧洞见。',paragraphs:['汤姆逊通过克拉珀龙的重述接触卡诺理论，并在 1848 年提出建立绝对温标的思路。他最初的温标与后来成熟的热力学温标需要在历史上加以区分。','面对焦耳的热功相当实验，早期卡诺理论中热质守恒的前提受到挑战。开尔文逐渐接受热的动力理论，在 1851 年的工作中重新组织相关原理。','后来成熟的绝对温标与可逆热机的热量比相联系。使用 ηmax = 1 − Tc/Th 时，Tc 和 Th 必须是开尔文温度。']}
-};
+const people = window.atlasPeople;
 
 let eventIndex = 0;
 let lastDialogTrigger = null;
@@ -52,7 +46,7 @@ $('#timeline-track').innerHTML=events.map((event,index)=>`<button class="event-b
 $('#carousel-dots').innerHTML=events.map((event,index)=>`<button class="carousel-dot" data-dot="${index}" aria-label="第 ${index+1} 个时刻，${event.year}" aria-pressed="${index===0}"><span></span></button>`).join('');
 deck.innerHTML=events.map((event,index)=>`<article class="event-panel carousel-card" data-slide="${index}" data-visual="${eventVisuals[index]}" role="group" aria-roledescription="展卡" aria-label="${index+1} / ${events.length}，${event.year}，${event.title}" aria-hidden="true" inert><div class="event-copy"><span class="event-tag"><span class="tiny-dot"></span>${event.tag}</span><span class="event-archive-label">ARCHIVE / ${String(index+1).padStart(2,'0')}</span><h3>${event.title}</h3><p>${event.summary}</p><button class="event-read" data-read="${index}">阅读这个故事 <span aria-hidden="true">↗</span></button><div class="card-bottom-line"><span>THOUGHT · EVIDENCE · CHANGE</span><span>${event.year}</span></div></div><div class="event-art"><span class="event-year-watermark" aria-hidden="true">${event.year}</span><div class="event-orbit" aria-hidden="true"></div>${event.image?`<div class="portrait-mount"><img class="event-portrait" src="assets/${event.image}.webp" alt="" width="270" height="342"></div>`:`<div class="idea-object idea-${eventVisuals[index]}" aria-hidden="true"><span></span><span></span><span></span></div>`}<div class="event-quote">${event.formula?`<span class="event-formula">${event.formula}</span>`:''}${event.quote}<small>${event.caption}</small></div><span class="event-art-number" aria-hidden="true">${String(index+1).padStart(2,'0')} / COLLECTION</span></div></article>`).join('');
 
-let tourEnabled=false,tourTimer=0,tourFrame=0,tourInView=false,tourHovered=false;
+let tourEnabled=!reducedMotion.matches,tourTimer=0,tourFrame=0,tourInView=false,tourHovered=false;
 const tourDuration=7200;
 const playButton=$('#carousel-play');
 function clearTourClock(){clearTimeout(tourTimer);cancelAnimationFrame(tourFrame);tourTimer=0;tourFrame=0;playButton.style.setProperty('--tour-progress','0');}
@@ -125,106 +119,16 @@ selectEvent(0);updateTourControl();
 
 $$('[data-person]').forEach(button=>button.addEventListener('click',()=>{
   const person=people[button.dataset.person];
-  openReading(person.name,'PEOPLE & IDEAS',`<div class="dialog-person-role">${person.english}</div><h3>${person.lead}</h3>${person.paragraphs.map(p=>`<p>${p}</p>`).join('')}`,button);
+  openReading(person.name,'PEOPLE & IDEAS',`<div class="dialog-person-role">${person.english}</div><h3>${person.lead}</h3>${person.sections.map(s=>`<section class="person-story-section"><h4>${s.title}</h4>${s.paragraphs.map(p=>`<p>${p}</p>`).join('')}</section>`).join('')}<div class="story-question"><span>带着一个问题离开</span><p>${person.question}</p></div>`,button);
 }));
 
-const sourceContent = `<p>本页依据用户提供的《资料.docx》整理，将材料中的历史主线改写为时间线、人物阅读与交互教学模型。人物观点旁的短句为概括性文案，不作为历史人物原话引用。</p><h3>阅读范围与内容处理</h3><p>内容涵盖热质说、热功相当、卡诺效率极限、熵、低温极限与热平衡。文档中的编辑批注不作为网页操作指令。为使四条定律的概览完整，第三定律提供简要介绍。</p><p>没有采用材料中无法充分核实的心理描写、私人对话与戏剧化轶事。材料中的“普利策奖”表述未采用；卡诺效率用绝对温度比表达；第零定律的命名以 20 世纪 30 年代标注，避免把单个出版年份当作唯一的起点。</p><h3>延伸阅读与核对来源</h3><ul><li><a href="https://academicweb.nd.edu/~powers/ame.20231/thompson1798.pdf" target="_blank" rel="noopener noreferrer">伦福德 1798 年摩擦生热论文</a>：摩擦生热及其实验背景。</li><li><a href="https://www.gutenberg.org/ebooks/78610" target="_blank" rel="noopener noreferrer">卡诺《关于火的动力的思考》后出英文译本</a>：卡诺的论证背景、著作与幸存笔记。</li><li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co2526/mechanical-equivalent-of-heat-apparatus" target="_blank" rel="noopener noreferrer">Science Museum Group：热功当量装置</a>：焦耳装置及测量原理。</li><li><a href="https://www.mdpi.org/lin/clausius/clausius.htm" target="_blank" rel="noopener noreferrer">克劳修斯 1865 年论文译文节选</a>：熵的命名和相关原理。</li><li><a href="https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/" target="_blank" rel="noopener noreferrer">MIT OpenCourseWare：Thermodynamics and Climate Change</a>：现代卡诺模型与热力学基础。</li><li><a href="https://www.nobelprize.org/prizes/chemistry/1920/nernst/facts/" target="_blank" rel="noopener noreferrer">诺贝尔奖官网：瓦尔特·能斯特</a>：1920 年诺贝尔化学奖。</li></ul><h3>实验假设</h3><p>热机模型：两个恒温热源、可逆循环、输入热量固定为 100 J，效率为 1 − Tc/Th，温度单位为 K；实际热机低于此极限。</p><p>焦耳模型：重物 10 kg，下降 1—4 m；水 0.10 kg，比热 4180 J/(kg·K)，g = 9.81 m/s²，初温 20 °C。忽略容器热容、散热和传动损失，使用 Mgh = mcΔT。</p><p>传热模型：两物体热容均为 100 J/K，初温分别为 360 K 与 300 K。整体绝热，平衡温度 330 K；使用保守的温度插值表达接近平衡，动画时长不代表真实传热速率。</p><h3>图像来源</h3><p>本地肖像沿用工作区已保存的公共领域历史图像：<a href="https://commons.wikimedia.org/wiki/File:Rumford.jpg" target="_blank" rel="noopener noreferrer">伦福德</a>、<a href="https://commons.wikimedia.org/wiki/File:Sadi_Carnot.jpeg" target="_blank" rel="noopener noreferrer">卡诺</a>、<a href="https://commons.wikimedia.org/wiki/File:Joule_James_sitting.jpg" target="_blank" rel="noopener noreferrer">焦耳</a>、<a href="https://commons.wikimedia.org/wiki/File:Rudolf_Clausius_01.jpg" target="_blank" rel="noopener noreferrer">克劳修斯</a>。首页装置为概念性示意绘图，不声称复刻某台历史机械。</p><h3>资料中的视频</h3><div class="source-links"><a href="https://www.bilibili.com/video/BV1s2421Z7qJ/" target="_blank" rel="noopener noreferrer">相关视频 01 ↗</a><a href="https://www.bilibili.com/video/BV1Dt4y1o736/" target="_blank" rel="noopener noreferrer">相关视频 02 ↗</a></div>`;
+const sourceContent = `<p>本页依据用户提供的《资料.docx》整理，将材料中的历史主线改写为时间线、人物阅读与交互教学模型。人物观点旁的短句为概括性文案，不作为历史人物原话引用。</p><h3>阅读范围与内容处理</h3><p>内容涵盖热质说、热功相当、卡诺效率极限、熵、低温极限与热平衡。文档中的编辑批注不作为网页操作指令。为使四条定律的概览完整，第三定律提供简要介绍。</p><p>没有采用材料中无法充分核实的心理描写、私人对话与戏剧化轶事。材料中的“普利策奖”表述未采用；卡诺效率用绝对温度比表达；第零定律的命名以 20 世纪 30 年代标注，避免把单个出版年份当作唯一的起点。</p><h3>延伸阅读与核对来源</h3><ul><li><a href="https://academicweb.nd.edu/~powers/ame.20231/thompson1798.pdf" target="_blank" rel="noopener noreferrer">伦福德 1798 年摩擦生热论文</a>：摩擦生热及其实验背景。</li><li><a href="https://www.gutenberg.org/ebooks/78610" target="_blank" rel="noopener noreferrer">卡诺《关于火的动力的思考》后出英文译本</a>：卡诺的论证背景、著作与幸存笔记。</li><li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co2526/mechanical-equivalent-of-heat-apparatus" target="_blank" rel="noopener noreferrer">Science Museum Group：热功当量装置</a>：焦耳装置及测量原理。</li><li><a href="https://www.mdpi.org/lin/clausius/clausius.htm" target="_blank" rel="noopener noreferrer">克劳修斯 1865 年论文译文节选</a>：熵的命名和相关原理。</li><li><a href="https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/" target="_blank" rel="noopener noreferrer">MIT OpenCourseWare：Thermodynamics and Climate Change</a>：现代卡诺模型与热力学基础。</li><li><a href="https://www.nobelprize.org/prizes/chemistry/1920/nernst/facts/" target="_blank" rel="noopener noreferrer">诺贝尔奖官网：瓦尔特·能斯特</a>：1920 年诺贝尔化学奖。</li></ul><h3>实验假设</h3><p>卡诺循环：理想单原子气体，γ = 5/3；等温膨胀体积比 1.5。两段等温过程满足 pV = 常量，两段可逆绝热过程满足 pV^γ = 常量。温度与体积读数、状态点和路径共用同一计算模型，坐标随温度比调整。效率上限为 1 − Tc/Th，温度单位为 K。</p><p>焦耳模型：重物 10 kg，下降 1—4 m；水 0.10 kg，比热 4180 J/(kg·K)，g = 9.81 m/s²，初温 20 °C。忽略容器热容、散热和传动损失，使用 Mgh = mcΔT。</p><p>传热模型：两物体热容均为 100 J/K，初温分别为 360 K 与 300 K。整体绝热，平衡温度 330 K；使用指数模型表达接近平衡，动画时长不代表真实传热速率。</p><p>焦耳与传热模型的动画结束后会定格观察，再由教学演示重新准备初态。重新提升重物、恢复初始水温或分开物体并恢复温差都需要外界参与；自动复播不是无代价的实际物理循环。传热末态为接近平衡，并非有限时间严格达到平衡。摩擦装置复用指定的本地网页，保留固定镗头与旋转金属筒的相对运动，温度条不对应原始测量数据。</p><h3>图像来源</h3><p>本地肖像沿用工作区已保存的公共领域历史图像：<a href="https://commons.wikimedia.org/wiki/File:Rumford.jpg" target="_blank" rel="noopener noreferrer">伦福德</a>、<a href="https://commons.wikimedia.org/wiki/File:Sadi_Carnot.jpeg" target="_blank" rel="noopener noreferrer">卡诺</a>、<a href="https://commons.wikimedia.org/wiki/File:Joule_James_sitting.jpg" target="_blank" rel="noopener noreferrer">焦耳</a>、<a href="https://commons.wikimedia.org/wiki/File:Rudolf_Clausius_01.jpg" target="_blank" rel="noopener noreferrer">克劳修斯</a>。克拉珀龙与开尔文卡片采用标注为“思想档案”的原创图形，不作为人物肖像。首页装置为概念性示意绘图，不声称复刻某台历史机械。</p><h3>资料中的视频</h3><div class="source-links"><a href="https://www.bilibili.com/video/BV1s2421Z7qJ/" target="_blank" rel="noopener noreferrer">相关视频 01 ↗</a><a href="https://www.bilibili.com/video/BV1Dt4y1o736/" target="_blank" rel="noopener noreferrer">相关视频 02 ↗</a></div>`;
 $$('[data-sources]').forEach(button=>button.addEventListener('click',()=>openReading('资料与阅读说明','ABOUT THIS EXPLORATION',sourceContent,button)));
 
 const menuButton=$('#menu-button'),mobileNav=$('#mobile-nav');
 menuButton.addEventListener('click',()=>{const expanded=menuButton.getAttribute('aria-expanded')==='true';menuButton.setAttribute('aria-expanded',String(!expanded));menuButton.setAttribute('aria-label',expanded?'打开导航':'关闭导航');mobileNav.hidden=expanded;});
 $$('a',mobileNav).forEach(a=>a.addEventListener('click',()=>{mobileNav.hidden=true;menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','打开导航');}));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mobileNav.hidden){mobileNav.hidden=true;menuButton.setAttribute('aria-expanded','false');menuButton.focus();}});
-
-function updateEngine() {
-  const hot=Number($('#hot-temperature').value),coldInput=$('#cold-temperature');
-  coldInput.max=hot-10;
-  if(Number(coldInput.value)>=hot)coldInput.value=hot-10;
-  const cold=Number(coldInput.value),efficiency=1-cold/hot,work=100*efficiency,waste=100-work;
-  $('#hot-output').value=`${hot} K`;$('#cold-output').value=`${cold} K`;
-  $('#cold-limit').textContent=`${hot-10} K`;
-  $('#hot-visual').textContent=`${hot} K`;$('#cold-visual').textContent=`${cold} K`;
-  $('#efficiency').textContent=(100*efficiency).toFixed(1).replace(/\.0$/,'');
-  $('#work-output').textContent=`${work.toFixed(1).replace(/\.0$/,'')} J`;
-  $('#waste-output').textContent=`放热 Qc = ${waste.toFixed(1).replace(/\.0$/,'')} J`;
-  $('#work-bar').style.width=`${work}%`;$('#waste-bar').style.width=`${waste}%`;
-  $('.energy-bar').setAttribute('aria-label',`输入100焦耳热量，输出功${work.toFixed(1)}焦耳，向低温热源排热${waste.toFixed(1)}焦耳`);
-}
-$('#hot-temperature').addEventListener('input',updateEngine);$('#cold-temperature').addEventListener('input',updateEngine);updateEngine();
-
-function animate(duration,render,done) {
-  let start=null,frame=0;
-  const tick=time=>{if(start===null)start=time;const p=Math.min((time-start)/duration,1);render(p);if(p<1)frame=requestAnimationFrame(tick);else done?.();};
-  if(reducedMotion.matches){render(1);done?.();return {cancel(){}};}
-  frame=requestAnimationFrame(tick);
-  return {cancel(){cancelAnimationFrame(frame);}};
-}
-let jouleAnimation=null,eqAnimation=null;
-function jouleRender(p,height) {
-  const work=10*9.81*height*p;
-  $('#water-temperature').textContent=(20+work/(.1*4180)).toFixed(2);
-  $('#joule-work').textContent=`${work.toFixed(1)} J`;$('#joule-energy').textContent=`${work.toFixed(1)} J`;
-  $('#weight-drawing').setAttribute('transform',`translate(0 ${p*65})`);
-  $('#paddle-drawing').style.transformOrigin='291px 174px';
-  $('#paddle-drawing').style.transform=`scaleX(${Math.cos(p*20*Math.PI)*.65+.35})`;
-}
-function resetJoule() {
-  jouleAnimation?.cancel();jouleAnimation=null;
-  $('#drop-height').disabled=false;$('#joule-start').disabled=false;$('#joule-start').innerHTML='释放重物 <span aria-hidden="true">↓</span>';
-  jouleRender(0,Number($('#drop-height').value));
-  $('#joule-work').textContent='0 J';$('#joule-energy').textContent='0 J';
-  $('#joule-status').textContent='调整高度，释放重物，观察温度变化。';
-}
-$('#drop-height').addEventListener('input',()=>{resetJoule();$('#height-output').value=`${Number($('#drop-height').value).toFixed(1)} m`;});
-$('#joule-start').addEventListener('click',()=>{
-  resetJoule();const height=Number($('#drop-height').value);
-  $('#drop-height').disabled=true;$('#joule-start').disabled=true;$('#joule-start').textContent='重物下降中…';
-  $('#joule-status').textContent='重物带动桨轮，机械功正在转化为水的内能。';
-  jouleAnimation=animate(2200,p=>jouleRender(p,height),()=>{
-    $('#joule-start').disabled=false;$('#drop-height').disabled=false;$('#joule-start').innerHTML='再做一次 <span aria-hidden="true">↻</span>';
-    $('#joule-status').textContent=`输入 ${(10*9.81*height).toFixed(1)} J 的功，水温升高 ${(10*9.81*height/(.1*4180)).toFixed(2)} °C。`;
-  });
-});
-$('#joule-reset').addEventListener('click',resetJoule);
-
-function equilibriumRender(p) {
-  const f=(Math.exp(-5*p)-Math.exp(-5))/(1-Math.exp(-5));
-  const hot=330+30*f,cold=330-30*f;
-  const entropy=100*Math.log(hot/360)+100*Math.log(cold/300);
-  $('#body-hot-value').innerHTML=`${hot.toFixed(1).replace(/\.0$/,'')}<small> K</small>`;
-  $('#body-cold-value').innerHTML=`${cold.toFixed(1).replace(/\.0$/,'')}<small> K</small>`;
-  $('#entropy-change').textContent=Math.max(0,entropy).toFixed(2);
-  $('#body-hot').style.backgroundColor=`rgb(${Math.round(102-23*p)} ${Math.round(77+11*p)} ${Math.round(53+10*p)})`;
-  $('#body-cold').style.backgroundColor=`rgb(${Math.round(49+30*p)} ${Math.round(93-5*p)} ${Math.round(74-11*p)})`;
-}
-function resetEquilibrium() {
-  eqAnimation?.cancel();eqAnimation=null;equilibriumRender(0);
-  $('#equilibrium-start').disabled=false;$('#equilibrium-start').innerHTML='让两个物体接触 <span aria-hidden="true">⇄</span>';
-  $('#equilibrium-status').textContent='总能量守恒，热量从高温一侧传向低温一侧。';
-}
-$('#equilibrium-start').addEventListener('click',()=>{
-  resetEquilibrium();$('#equilibrium-start').disabled=true;$('#equilibrium-start').textContent='正在接近热平衡…';
-  $('#equilibrium-status').textContent='温差正在减小；整体能量守恒，总熵逐渐增加。';
-  eqAnimation=animate(3600,equilibriumRender,()=>{
-    $('#equilibrium-start').disabled=false;$('#equilibrium-start').innerHTML='再观察一次 <span aria-hidden="true">↻</span>';
-    $('#equilibrium-status').textContent='两物体达到 330 K，总熵增加约 0.83 J/K；继续接触无净热量传递。';
-  });
-});
-$('#equilibrium-reset').addEventListener('click',resetEquilibrium);
-
-function selectLab(name,focus=false) {
-  resetJoule();resetEquilibrium();
-  $$('[data-lab]').forEach(button=>{const active=button.dataset.lab===name;button.setAttribute('aria-selected',String(active));button.tabIndex=active?0:-1;if(active&&focus)button.focus();});
-  $$('.lab-panel').forEach(panel=>panel.hidden=panel.id!==`panel-${name}`);
-}
-$$('[data-lab]').forEach(button=>{
-  button.addEventListener('click',()=>selectLab(button.dataset.lab));
-  button.addEventListener('keydown',e=>{
-    const tabs=$$('[data-lab]'),index=tabs.indexOf(button);let next=index;
-    if(e.key==='ArrowRight')next=(index+1)%tabs.length;else if(e.key==='ArrowLeft')next=(index-1+tabs.length)%tabs.length;else if(e.key==='Home')next=0;else if(e.key==='End')next=tabs.length-1;else return;
-    e.preventDefault();selectLab(tabs[next].dataset.lab,true);
-  });
-});
 
 let scrollScheduled=false;
 function updateReadingProgress(){const height=document.documentElement.scrollHeight-window.innerHeight;$('#reading-progress').style.width=`${height>0?window.scrollY/height*100:0}%`;scrollScheduled=false;}
