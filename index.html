@@ -4,14 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f3ed">
-  <meta name="description" content="从卡诺、焦耳到玻尔兹曼、吉布斯、普朗克与普里高津，沿着 12 位人物的故事探索热力学。附真实历史肖像、思想时间线与交互实验。">
+  <meta name="description" content="沿着 12 位人物的故事探索热力学：历史肖像、思想关系图、时间线、交互实验，以及发电、热泵、储能等六种现代应用。">
   <title>热的来路 · 热力学思想探索馆</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="depth.css">
   <link rel="stylesheet" href="glass.css">
+  <link rel="stylesheet" href="connections.css">
   <script src="experiment-models.js" defer></script>
   <script src="people.js" defer></script>
+  <script src="connections.js" defer></script>
   <script src="app.js" defer></script>
   <script src="laboratory.js" defer></script>
 </head>
@@ -19,10 +21,10 @@
   <a class="skip-link" href="#main">跳到主要内容</a>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="热的来路，返回首页"><span class="brand-symbol" aria-hidden="true">ϑ</span><span>热的来路<small>THE STORY OF HEAT</small></span></a>
-    <nav class="desktop-nav" aria-label="主导航"><a href="#timeline">思想时间线</a><a href="#laboratory">交互实验室</a><a href="#people">人物与传承</a></nav>
+    <nav class="desktop-nav" aria-label="主导航"><a href="#timeline">思想时间线</a><a href="#laboratory">交互实验室</a><a href="#people">人物与传承</a><a href="#connections">思想与应用</a></nav>
     <div class="header-actions"><button class="source-button" data-sources>阅读说明 <span aria-hidden="true">↗</span></button><a class="header-start" href="#timeline">开始探索 <span aria-hidden="true">↗</span></a><button id="menu-button" class="menu-button" aria-expanded="false" aria-controls="mobile-nav" aria-label="打开导航"><span></span><span></span></button></div>
   </header>
-  <nav id="mobile-nav" class="mobile-nav" aria-label="移动端导航" hidden><a href="#timeline">思想时间线</a><a href="#laboratory">交互实验室</a><a href="#laws">理解四条定律</a><a href="#people">人物与传承</a></nav>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="移动端导航" hidden><a href="#timeline">思想时间线</a><a href="#laboratory">交互实验室</a><a href="#laws">理解四条定律</a><a href="#people">人物与传承</a><a href="#connections">思想关系图</a><a href="#applications">今天的应用</a></nav>
   <main id="main">
     <section class="hero wrap" id="top">
       <div class="hero-copy"><div class="eyebrow"><span class="tiny-dot"></span> 科学思想探索馆 <span class="eyebrow-divider">/</span> VOL. 01</div><h1>热，如何<br>成为<span class="title-emphasis">动力？<svg viewBox="0 0 270 17" aria-hidden="true"><path d="M3 12Q118-3 265 7M17 16Q143 5 248 12"/></svg></span></h1><p class="hero-deck">从一门发烫的火炮，到改变世界的定律。<br>沿着实验、争论与不被理解的洞见，<br class="desktop-break">重新走一遍热力学的来路。</p><div class="hero-buttons"><a class="primary-button" href="#timeline">走进这段历史 <span aria-hidden="true">↘</span></a><a class="secondary-button" href="#laboratory"><span class="play-icon" aria-hidden="true">▷</span> 亲手做个实验</a></div><div class="hero-note"><span class="note-line"></span>理论的编号，是逻辑的顺序；<br>思想的诞生，却走过另一条路。</div></div>
@@ -116,6 +118,9 @@
     </div></div></section>
 
     <section class="people-section section-space" id="people"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">04 <span class="eyebrow-divider">/</span> THE PEOPLE BEHIND THE IDEAS</div><h2>一个问题，几代人的接力。</h2></div><p>从热机到分子，从平衡到非平衡。<br>12 位人物，读懂热力学如何走进现代。</p></div><div class="people-toolbar"><div class="people-filters" id="people-filters" role="group" aria-label="按研究方向筛选人物"></div><p id="people-count" role="status" aria-live="polite" aria-atomic="true">全部人物 · 12 位人物</p></div><div class="people-grid" id="people-grid"></div><div class="idea-chain"><span>一条思想的传播链</span><div><button data-person="carnot">卡诺</button><i>→</i><button data-person="clapeyron">克拉珀龙</button><i>→</i><button data-person="kelvin">开尔文</button><i>→</i><button data-person="clausius">克劳修斯</button></div><p>焦耳的实验，为这场理论重建提供了另一条证据线索。</p></div></div></section>
+
+    <section class="connections-section section-space" id="connections"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">05 <span class="eyebrow-divider">/</span> A MAP OF CONNECTED IDEAS</div><h2>思想之间，有路可循。</h2></div><p>选一个概念，看哪些人物与它相连。<br>再沿着问题，走进今天的应用。</p></div><div class="connection-layout"><div><div class="thought-map" id="thought-map"></div><p class="map-caption">点击概念，高亮相关人物与连线；点击肖像，阅读人物故事。连线表示本页选取的思想联系，不代表全部贡献或直接师承。手机上以分组关系呈现。</p></div><div class="connection-reading" id="concept-reading" aria-label="当前思想的解释"></div></div><p class="connection-status" id="concept-status" role="status" aria-live="polite" aria-atomic="true"></p></div></section>
+    <section class="applications-section section-space" id="applications"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">06 <span class="eyebrow-divider">/</span> THERMODYNAMICS, STILL AT WORK</div><h2>它今天，用在哪里？</h2></div><p>从厨房的冰箱，到远行的航天器。<br>看见设备，也看见背后的能量路径。</p></div><div class="application-shell"><div class="application-tabs" id="application-tabs" role="tablist" aria-label="选择现代应用"></div><div class="application-panel" id="application-panel" role="tabpanel" tabindex="0"><div class="application-exhibit"><div class="application-exhibit-heading"><span>ENERGY IN MOTION / 能量路径</span><button id="application-motion" type="button" aria-pressed="false">暂停流向示意 Ⅱ</button></div><div id="application-art"></div></div><div class="application-content" id="application-content"></div></div></div><p class="connection-status" id="application-status" role="status" aria-live="polite" aria-atomic="true"></p></div></section>
 
     <section class="closing wrap"><span class="eyebrow">KEEP ASKING QUESTIONS</span><p>科学前进的方式，<br>有时是重新理解一个<span>早已熟悉的问题。</span></p><a href="#laboratory" class="primary-button">带着问题，再试一次 <span aria-hidden="true">↗</span></a><span class="closing-decoration" aria-hidden="true">Q → W</span></section>
   </main>
