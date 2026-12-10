@@ -31,3 +31,9 @@
 人物由卡诺、焦耳、克劳修斯扩展至伦福德、克拉珀龙、开尔文六位。克拉珀龙与开尔文使用明确标注的思想档案图形卡；其余复用已有公共领域肖像。详细故事与思考题保存在 `people.js`。
 
 浏览器验证：`node qa/v3-check.mjs`。包含自动轮播、自动复播、数值守恒、暂停生命周期、六位故事、375–1440 px 布局、减少动态效果和 file:// 打开。截图与结果见 `qa/v3-*`。
+
+## GitHub Pages
+
+线上地址：https://zwz236900.github.io/thermodynamics-atlas/
+
+推送 `main` 分支后，`.github/workflows/pages.yml` 自动发布网页。部署包只包含 HTML、CSS、JavaScript 与 `assets/`，不包含本地服务器和 QA 文件。GitHub 仓库的 Pages 发布来源设为 GitHub Actions。
