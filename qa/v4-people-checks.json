@@ -1,0 +1,226 @@
+{
+  "checks": [
+    {
+      "name": "All 12 local portraits decode",
+      "pass": true
+    },
+    {
+      "name": "classical count",
+      "pass": true
+    },
+    {
+      "name": "classical selected",
+      "pass": true
+    },
+    {
+      "name": "classical status",
+      "pass": true
+    },
+    {
+      "name": "statistical count",
+      "pass": true
+    },
+    {
+      "name": "statistical selected",
+      "pass": true
+    },
+    {
+      "name": "statistical status",
+      "pass": true
+    },
+    {
+      "name": "quantum count",
+      "pass": true
+    },
+    {
+      "name": "quantum selected",
+      "pass": true
+    },
+    {
+      "name": "quantum status",
+      "pass": true
+    },
+    {
+      "name": "nonequilibrium count",
+      "pass": true
+    },
+    {
+      "name": "nonequilibrium selected",
+      "pass": true
+    },
+    {
+      "name": "nonequilibrium status",
+      "pass": true
+    },
+    {
+      "name": "all count",
+      "pass": true
+    },
+    {
+      "name": "all selected",
+      "pass": true
+    },
+    {
+      "name": "all status",
+      "pass": true
+    },
+    {
+      "name": "boltzmann portrait in reading",
+      "pass": true
+    },
+    {
+      "name": "boltzmann source and credit",
+      "pass": true
+    },
+    {
+      "name": "boltzmann three story chapters",
+      "pass": true
+    },
+    {
+      "name": "boltzmann focus restored",
+      "pass": true
+    },
+    {
+      "name": "gibbs portrait in reading",
+      "pass": true
+    },
+    {
+      "name": "gibbs source and credit",
+      "pass": true
+    },
+    {
+      "name": "gibbs three story chapters",
+      "pass": true
+    },
+    {
+      "name": "gibbs focus restored",
+      "pass": true
+    },
+    {
+      "name": "planck portrait in reading",
+      "pass": true
+    },
+    {
+      "name": "planck source and credit",
+      "pass": true
+    },
+    {
+      "name": "planck three story chapters",
+      "pass": true
+    },
+    {
+      "name": "planck focus restored",
+      "pass": true
+    },
+    {
+      "name": "nernst portrait in reading",
+      "pass": true
+    },
+    {
+      "name": "nernst source and credit",
+      "pass": true
+    },
+    {
+      "name": "nernst three story chapters",
+      "pass": true
+    },
+    {
+      "name": "nernst focus restored",
+      "pass": true
+    },
+    {
+      "name": "onsager portrait in reading",
+      "pass": true
+    },
+    {
+      "name": "onsager source and credit",
+      "pass": true
+    },
+    {
+      "name": "onsager three story chapters",
+      "pass": true
+    },
+    {
+      "name": "onsager focus restored",
+      "pass": true
+    },
+    {
+      "name": "prigogine portrait in reading",
+      "pass": true
+    },
+    {
+      "name": "prigogine source and credit",
+      "pass": true
+    },
+    {
+      "name": "prigogine three story chapters",
+      "pass": true
+    },
+    {
+      "name": "prigogine focus restored",
+      "pass": true
+    },
+    {
+      "name": "Keyboard activates filter",
+      "pass": true
+    },
+    {
+      "name": "Filter fits 375",
+      "pass": true
+    },
+    {
+      "name": "Touch targets 375",
+      "pass": true
+    },
+    {
+      "name": "Mobile reading fits",
+      "pass": true
+    },
+    {
+      "name": "Filter fits 390",
+      "pass": true
+    },
+    {
+      "name": "Touch targets 390",
+      "pass": true
+    },
+    {
+      "name": "Filter fits 600",
+      "pass": true
+    },
+    {
+      "name": "Touch targets 600",
+      "pass": true
+    },
+    {
+      "name": "Filter fits 768",
+      "pass": true
+    },
+    {
+      "name": "Touch targets 768",
+      "pass": true
+    },
+    {
+      "name": "Filter fits 1024",
+      "pass": true
+    },
+    {
+      "name": "Touch targets 1024",
+      "pass": true
+    },
+    {
+      "name": "Filter fits 1440",
+      "pass": true
+    },
+    {
+      "name": "Touch targets 1440",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": []
+}
