@@ -1,0 +1,354 @@
+{
+  "checks": [
+    {
+      "name": "Mobile hero flywheel turns",
+      "pass": true
+    },
+    {
+      "name": "Mobile hero connecting rod moves",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 320",
+      "pass": true
+    },
+    {
+      "name": "Full SVG network visible 320",
+      "pass": true
+    },
+    {
+      "name": "All 18 edges retained 320",
+      "pass": true
+    },
+    {
+      "name": "Touch targets retained 320",
+      "pass": true
+    },
+    {
+      "name": "Buttons do not overlap 320",
+      "pass": true
+    },
+    {
+      "name": "Edges follow portrait centers after resize 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 360",
+      "pass": true
+    },
+    {
+      "name": "Full SVG network visible 360",
+      "pass": true
+    },
+    {
+      "name": "All 18 edges retained 360",
+      "pass": true
+    },
+    {
+      "name": "Touch targets retained 360",
+      "pass": true
+    },
+    {
+      "name": "Buttons do not overlap 360",
+      "pass": true
+    },
+    {
+      "name": "Edges follow portrait centers after resize 360",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 375",
+      "pass": true
+    },
+    {
+      "name": "Full SVG network visible 375",
+      "pass": true
+    },
+    {
+      "name": "All 18 edges retained 375",
+      "pass": true
+    },
+    {
+      "name": "Touch targets retained 375",
+      "pass": true
+    },
+    {
+      "name": "Buttons do not overlap 375",
+      "pass": true
+    },
+    {
+      "name": "Edges follow portrait centers after resize 375",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 390",
+      "pass": true
+    },
+    {
+      "name": "Full SVG network visible 390",
+      "pass": true
+    },
+    {
+      "name": "All 18 edges retained 390",
+      "pass": true
+    },
+    {
+      "name": "Touch targets retained 390",
+      "pass": true
+    },
+    {
+      "name": "Buttons do not overlap 390",
+      "pass": true
+    },
+    {
+      "name": "Edges follow portrait centers after resize 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 430",
+      "pass": true
+    },
+    {
+      "name": "Full SVG network visible 430",
+      "pass": true
+    },
+    {
+      "name": "All 18 edges retained 430",
+      "pass": true
+    },
+    {
+      "name": "Touch targets retained 430",
+      "pass": true
+    },
+    {
+      "name": "Buttons do not overlap 430",
+      "pass": true
+    },
+    {
+      "name": "Edges follow portrait centers after resize 430",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 600",
+      "pass": true
+    },
+    {
+      "name": "Full SVG network visible 600",
+      "pass": true
+    },
+    {
+      "name": "All 18 edges retained 600",
+      "pass": true
+    },
+    {
+      "name": "Touch targets retained 600",
+      "pass": true
+    },
+    {
+      "name": "Buttons do not overlap 600",
+      "pass": true
+    },
+    {
+      "name": "Edges follow portrait centers after resize 600",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 650",
+      "pass": true
+    },
+    {
+      "name": "Full SVG network visible 650",
+      "pass": true
+    },
+    {
+      "name": "All 18 edges retained 650",
+      "pass": true
+    },
+    {
+      "name": "Touch targets retained 650",
+      "pass": true
+    },
+    {
+      "name": "Buttons do not overlap 650",
+      "pass": true
+    },
+    {
+      "name": "Edges follow portrait centers after resize 650",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 651",
+      "pass": true
+    },
+    {
+      "name": "Full SVG network visible 651",
+      "pass": true
+    },
+    {
+      "name": "All 18 edges retained 651",
+      "pass": true
+    },
+    {
+      "name": "Touch targets retained 651",
+      "pass": true
+    },
+    {
+      "name": "Buttons do not overlap 651",
+      "pass": true
+    },
+    {
+      "name": "Edges follow portrait centers after resize 651",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 768",
+      "pass": true
+    },
+    {
+      "name": "Full SVG network visible 768",
+      "pass": true
+    },
+    {
+      "name": "All 18 edges retained 768",
+      "pass": true
+    },
+    {
+      "name": "Touch targets retained 768",
+      "pass": true
+    },
+    {
+      "name": "Buttons do not overlap 768",
+      "pass": true
+    },
+    {
+      "name": "Edges follow portrait centers after resize 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 1024",
+      "pass": true
+    },
+    {
+      "name": "Full SVG network visible 1024",
+      "pass": true
+    },
+    {
+      "name": "All 18 edges retained 1024",
+      "pass": true
+    },
+    {
+      "name": "Touch targets retained 1024",
+      "pass": true
+    },
+    {
+      "name": "Buttons do not overlap 1024",
+      "pass": true
+    },
+    {
+      "name": "Edges follow portrait centers after resize 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "Full SVG network visible 1440",
+      "pass": true
+    },
+    {
+      "name": "All 18 edges retained 1440",
+      "pass": true
+    },
+    {
+      "name": "Touch targets retained 1440",
+      "pass": true
+    },
+    {
+      "name": "Buttons do not overlap 1440",
+      "pass": true
+    },
+    {
+      "name": "Edges follow portrait centers after resize 1440",
+      "pass": true
+    },
+    {
+      "name": "Mobile efficiency highlights correct paths",
+      "pass": true
+    },
+    {
+      "name": "Mobile efficiency flow animated",
+      "pass": true
+    },
+    {
+      "name": "Mobile energy highlights correct paths",
+      "pass": true
+    },
+    {
+      "name": "Mobile energy flow animated",
+      "pass": true
+    },
+    {
+      "name": "Mobile entropy highlights correct paths",
+      "pass": true
+    },
+    {
+      "name": "Mobile entropy flow animated",
+      "pass": true
+    },
+    {
+      "name": "Mobile statistics highlights correct paths",
+      "pass": true
+    },
+    {
+      "name": "Mobile statistics flow animated",
+      "pass": true
+    },
+    {
+      "name": "Mobile quantum highlights correct paths",
+      "pass": true
+    },
+    {
+      "name": "Mobile quantum flow animated",
+      "pass": true
+    },
+    {
+      "name": "Mobile nonequilibrium highlights correct paths",
+      "pass": true
+    },
+    {
+      "name": "Mobile nonequilibrium flow animated",
+      "pass": true
+    },
+    {
+      "name": "Connection animation advances on phone",
+      "pass": true
+    },
+    {
+      "name": "Mobile graph portrait opens story",
+      "pass": true
+    },
+    {
+      "name": "Mobile application energy flow plays",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion keeps complete graph",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion stops graph flow",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion stops hero",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": []
+}

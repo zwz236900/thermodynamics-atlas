@@ -7,4 +7,32 @@
 [data-motion=paused] .energy-dash{animation-play-state:paused}.concept-node:focus-visible,.map-person:focus-visible,.connection-person-link:focus-visible,.connection-actions button:focus-visible,.application-tabs button:focus-visible,.pump-switch button:focus-visible,.application-exhibit-heading button:focus-visible{outline:3px solid #b18a4d;outline-offset:4px}.application-content,.connection-reading{overflow-wrap:anywhere}@keyframes energy-flow{to{stroke-dashoffset:-42}}
 @media(max-width:1100px){.connection-layout{grid-template-columns:1fr}.thought-map{padding:25px}.map-plane{max-width:900px;margin:auto}.map-person img{width:64px;height:64px}.map-person span{font-size:12px}.concept-node small{font-size:9px}.concept-node strong{font-size:24px}.connection-reading{display:block}.application-panel{gap:25px;padding:27px}.application-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.application-tabs button{min-height:72px}.application-tabs small{margin-top:3px}.application-exhibit{padding:17px 13px}.application-content h3{font-size:24px}.application-flow{grid-template-columns:1fr}.application-flow li{padding:8px 12px}.application-flow li>span{display:inline;margin-right:12px}.application-flow li+li:before{display:none}.application-art-caption{flex-direction:column;gap:4px}}
 @media(max-width:650px){.thought-map{padding:20px 16px;display:block}.map-plane{aspect-ratio:auto}.map-lines,.map-axis{display:none}.map-concepts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.concept-node{position:relative;left:auto;top:auto;transform:none;width:100%;min-height:68px;padding:11px 5px}.concept-node small{font-size:8px;letter-spacing:0}.concept-node strong{font-size:22px}.map-portraits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px 8px;margin-top:28px;padding-top:23px;border-top:1px solid #a9ba9966}.map-person{position:relative;left:auto;top:auto;transform:none;width:100%;min-height:75px;padding:4px 0}.map-person img{width:46px;height:46px}.map-person span{font-size:11px;margin-top:7px}.map-person:not(.connected) img{opacity:.45}.map-person.connected:after{content:'相关';display:block;font-size:9px;color:#7b653e;line-height:1.6}.map-caption{font-size:11px}.connection-reading{padding:24px}.connection-reading h3{font-size:25px}.connection-reading p{font-size:14px}.application-tabs{padding:12px;gap:7px;grid-template-columns:repeat(2,minmax(0,1fr))}.application-tabs button{font-size:13px;padding:10px;min-height:82px}.application-tabs small{font-size:10px}.application-panel{display:flex;flex-direction:column;padding:17px;gap:30px}.application-exhibit{position:static;top:auto;width:100%;padding:18px 12px 14px}.application-content{padding:0 7px 9px;width:100%}.application-content h3{font-size:25px}.application-svg{margin-top:18px}.application-svg text{font-size:17px}.application-exhibit-heading{font-size:9px;letter-spacing:.5px}.application-exhibit-heading button{min-height:44px;font-size:10px}.application-art-caption{font-size:9px}.application-flow{grid-template-columns:1fr}.connection-formula{font-size:25px}.connection-layout{gap:23px}}
-@media(prefers-reduced-motion:reduce){.energy-dash{animation:none}.map-lines path,.concept-node,.map-person{transition:none}}
+/* Keep the complete animated network on every screen size. */
+.map-lines{pointer-events:none}
+.map-lines path.active{stroke-dasharray:9 7;animation:thought-flow 3s linear infinite;filter:drop-shadow(0 0 3px #c39a5b66)}
+@keyframes thought-flow{to{stroke-dashoffset:-48}}
+@media(max-width:800px){
+  .thought-map{padding:18px 10px}
+  .map-plane{height:730px;aspect-ratio:auto}
+  .map-lines{display:block}
+  .map-axis{display:block;top:29.5%;width:100%;text-align:center;font-size:10px;letter-spacing:2px}
+  .map-concepts,.map-portraits{display:contents}
+  .concept-node{position:absolute;left:27%;top:39%;transform:translate(-50%,-50%);width:43%;min-height:76px;padding:10px 3px}
+  .concept-node:nth-child(even){left:73%}
+  .concept-node:nth-child(n+3){top:51%}
+  .concept-node:nth-child(n+5){top:63%}
+  .concept-node strong{font-size:clamp(18px,5.5vw,24px)}
+  .concept-node small{font-size:7px;letter-spacing:0}
+  .map-person{position:absolute;left:16%;top:8%;transform:translate(-50%,-50%);width:30%;min-height:83px;padding:5px 0}
+  .map-person:nth-child(3n+2){left:50%}
+  .map-person:nth-child(3n){left:84%}
+  .map-person:nth-child(n+4){top:22%}
+  .map-person:nth-child(n+7){top:78%}
+  .map-person:nth-child(n+10){top:92%}
+  .map-person img{width:52px;height:52px}
+  .map-person span{font-size:11px;white-space:nowrap;margin-top:6px}
+  .map-person.connected:after{position:absolute;top:4px;right:calc(50% - 34px);padding:1px 4px;border:1px solid #fff3d6;border-radius:8px;background:#355740;color:#fff3d6;font-size:8px}
+  .map-lines path{stroke-width:1.1;opacity:.13}
+  .map-lines path.active{stroke-width:2;opacity:.9}
+}
+@media(prefers-reduced-motion:reduce){.energy-dash,.map-lines path.active{animation:none}.map-lines path,.concept-node,.map-person{transition:none}}

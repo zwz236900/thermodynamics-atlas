@@ -23,6 +23,22 @@
   const map=document.querySelector('#thought-map');
   const lines=Object.entries(concepts).flatMap(([key,c])=>c.people.map(id=>{const a=positions[id],b=centers[key];return `<path data-concept-edge="${key}" d="M${a.x*9},${a.y*5.6} C${a.x*9},${(a.y+b.y)*2.8} ${b.x*9},${(a.y+b.y)*2.8} ${b.x*9},${b.y*5.6}"/>`;})).join('');
   map.innerHTML=`<div class="map-plane" aria-label="人物与概念的关系图"><svg class="map-lines" viewBox="0 0 900 560" aria-hidden="true">${lines}</svg><div class="map-concepts" role="group" aria-label="选择思想概念">${Object.entries(concepts).map(([key,c],i)=>`<button class="concept-node" data-concept="${key}" aria-pressed="${i===0}" aria-controls="concept-reading" style="--x:${centers[key].x}%;--y:${centers[key].y}%"><small>${String(i+1).padStart(2,'0')} / ${c.en}</small><strong>${c.name}</strong></button>`).join('')}</div><div class="map-portraits" role="group" aria-label="人物肖像，点击阅读故事">${ids.map(id=>`<button class="map-person" data-person="${id}" data-map-person="${id}" style="--x:${positions[id].x}%;--y:${positions[id].y}%"><img src="assets/${id}.webp" width="70" height="70" alt=""><span>${short(id)}</span></button>`).join('')}</div><span class="map-axis" aria-hidden="true">问题相连 · 思想继续</span></div>`;
+  // Measure the real layout so the full graph also connects correctly on phones.
+  const plane=map.querySelector('.map-plane'),mapSvg=map.querySelector('.map-lines');
+  function layoutMap(){
+    const bounds=plane.getBoundingClientRect();
+    mapSvg.setAttribute('viewBox',`0 0 ${bounds.width} ${bounds.height}`);
+    const center=el=>{const r=el.getBoundingClientRect();return{x:r.left+r.width/2-bounds.left,y:r.top+r.height/2-bounds.top};};
+    for(const [key,c]of Object.entries(concepts)){
+      const b=center(map.querySelector(`[data-concept="${key}"]`));
+      map.querySelectorAll(`[data-concept-edge="${key}"]`).forEach((path,i)=>{
+        const a=center(map.querySelector(`[data-map-person="${c.people[i]}"] img`)),middle=(a.y+b.y)/2;
+        path.setAttribute('d',`M${a.x},${a.y} C${a.x},${middle} ${b.x},${middle} ${b.x},${b.y}`);
+      });
+    }
+  }
+  new ResizeObserver(layoutMap).observe(plane);
+  document.fonts.ready.then(layoutMap);
   function personLinks(ids){return ids.map(id=>`<button class="connection-person-link" data-person="${id}"><img src="assets/${id}.webp" alt="" width="32" height="32">${short(id)}<span aria-hidden="true">↗</span></button>`).join('');}
   function selectConcept(key){const c=concepts[key];document.querySelectorAll('[data-concept]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.concept===key)));document.querySelectorAll('[data-concept-edge]').forEach(p=>p.classList.toggle('active',p.dataset.conceptEdge===key));document.querySelectorAll('[data-map-person]').forEach(p=>{const active=c.people.includes(p.dataset.mapPerson);p.classList.toggle('connected',active);p.setAttribute('aria-label',short(p.dataset.mapPerson)+(active?'，与'+c.name+'相关，阅读故事':'，阅读故事'));});document.querySelector('#concept-reading').innerHTML=`<span class="connection-kicker">${c.en} / 思想档案</span><h3>${c.question}</h3><div class="connection-formula">${c.formula}</div><p>${c.text}</p><div class="concept-people">${personLinks(c.people)}</div><div class="concept-bridge">${c.bridge}</div><div class="connection-actions"><button data-open-application="${c.case}">看看今天的应用 ↗</button>${c.lab?`<button data-open-lab="${c.lab}">进入相关实验 ↗</button>`:''}</div>`;document.querySelector('#concept-status').textContent='已选择'+c.name+'，关联'+c.people.length+'位人物';map.dataset.selected=key;}
   document.querySelectorAll('[data-concept]').forEach(b=>b.addEventListener('click',()=>selectConcept(b.dataset.concept)));

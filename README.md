@@ -48,6 +48,12 @@
 
 功能与样式分别位于 `connections.js` 和 `connections.css`，已加入 Pages 部署清单。人物弹窗改用事件委托，支持关系图和应用区动态生成的人物入口。验证脚本为 `qa/v5-check.mjs`、`qa/v5-regression.mjs`，截图及结果见 `qa/v5-*`。
 
+## 移动端完整关系图（v6）
+
+修改前保存标签 `v5-before-mobile-animation`。手机与平板保留全部人物、概念和 18 条思想连线，改用纵向关系图；选中概念时，关联路径高亮并持续流动。连线路径根据按钮和头像的实际位置计算，随窗口尺寸与字体加载重新定位，不因屏幕较小隐藏或降级。首页热机继续以统一转角驱动飞轮、连杆和活塞，现代应用保留动态能量流。系统主动启用减少动态效果时，保留完整图形并停止自动运动。
+
+验证：`node qa/v6-mobile-check.mjs` 检查移动端动画、关系图完整性、连线定位、触摸操作和 320–1440 px 布局；`node qa/v6-check.mjs` 检查原有关系图、应用、故事与交互。
+
 ## GitHub Pages 发布地址
 
 线上地址：https://zwz236900.github.io/thermodynamics-atlas/

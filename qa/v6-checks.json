@@ -1,0 +1,662 @@
+{
+  "checks": [
+    {
+      "name": "Six concepts",
+      "pass": true
+    },
+    {
+      "name": "Twelve map portraits",
+      "pass": true
+    },
+    {
+      "name": "efficiency selected",
+      "pass": true
+    },
+    {
+      "name": "efficiency people highlight",
+      "pass": true
+    },
+    {
+      "name": "efficiency highlighted edges",
+      "pass": true
+    },
+    {
+      "name": "efficiency reading links",
+      "pass": true
+    },
+    {
+      "name": "efficiency opens detailed person",
+      "pass": true
+    },
+    {
+      "name": "efficiency returns focus",
+      "pass": true
+    },
+    {
+      "name": "energy selected",
+      "pass": true
+    },
+    {
+      "name": "energy people highlight",
+      "pass": true
+    },
+    {
+      "name": "energy highlighted edges",
+      "pass": true
+    },
+    {
+      "name": "energy reading links",
+      "pass": true
+    },
+    {
+      "name": "energy opens detailed person",
+      "pass": true
+    },
+    {
+      "name": "energy returns focus",
+      "pass": true
+    },
+    {
+      "name": "entropy selected",
+      "pass": true
+    },
+    {
+      "name": "entropy people highlight",
+      "pass": true
+    },
+    {
+      "name": "entropy highlighted edges",
+      "pass": true
+    },
+    {
+      "name": "entropy reading links",
+      "pass": true
+    },
+    {
+      "name": "entropy opens detailed person",
+      "pass": true
+    },
+    {
+      "name": "entropy returns focus",
+      "pass": true
+    },
+    {
+      "name": "statistics selected",
+      "pass": true
+    },
+    {
+      "name": "statistics people highlight",
+      "pass": true
+    },
+    {
+      "name": "statistics highlighted edges",
+      "pass": true
+    },
+    {
+      "name": "statistics reading links",
+      "pass": true
+    },
+    {
+      "name": "statistics opens detailed person",
+      "pass": true
+    },
+    {
+      "name": "statistics returns focus",
+      "pass": true
+    },
+    {
+      "name": "quantum selected",
+      "pass": true
+    },
+    {
+      "name": "quantum people highlight",
+      "pass": true
+    },
+    {
+      "name": "quantum highlighted edges",
+      "pass": true
+    },
+    {
+      "name": "quantum reading links",
+      "pass": true
+    },
+    {
+      "name": "quantum opens detailed person",
+      "pass": true
+    },
+    {
+      "name": "quantum returns focus",
+      "pass": true
+    },
+    {
+      "name": "nonequilibrium selected",
+      "pass": true
+    },
+    {
+      "name": "nonequilibrium people highlight",
+      "pass": true
+    },
+    {
+      "name": "nonequilibrium highlighted edges",
+      "pass": true
+    },
+    {
+      "name": "nonequilibrium reading links",
+      "pass": true
+    },
+    {
+      "name": "nonequilibrium opens detailed person",
+      "pass": true
+    },
+    {
+      "name": "nonequilibrium returns focus",
+      "pass": true
+    },
+    {
+      "name": "Map portrait opens by keyboard",
+      "pass": true
+    },
+    {
+      "name": "Concept keyboard activation",
+      "pass": true
+    },
+    {
+      "name": "Concept navigates to application",
+      "pass": true
+    },
+    {
+      "name": "Cross link focus",
+      "pass": true
+    },
+    {
+      "name": "Refrigeration mode COP 3",
+      "pass": true
+    },
+    {
+      "name": "Heating mode COP 4",
+      "pass": true
+    },
+    {
+      "name": "Application motion plays in view",
+      "pass": true
+    },
+    {
+      "name": "Motion can pause",
+      "pass": true
+    },
+    {
+      "name": "power selected tab",
+      "pass": true
+    },
+    {
+      "name": "power unique diagram",
+      "pass": true
+    },
+    {
+      "name": "power flow steps",
+      "pass": true
+    },
+    {
+      "name": "power model note",
+      "pass": true
+    },
+    {
+      "name": "power manual pause persists",
+      "pass": true
+    },
+    {
+      "name": "power reference",
+      "pass": true
+    },
+    {
+      "name": "power related story opens",
+      "pass": true
+    },
+    {
+      "name": "power story focus returns",
+      "pass": true
+    },
+    {
+      "name": "heatpump selected tab",
+      "pass": true
+    },
+    {
+      "name": "heatpump unique diagram",
+      "pass": true
+    },
+    {
+      "name": "heatpump flow steps",
+      "pass": true
+    },
+    {
+      "name": "heatpump model note",
+      "pass": true
+    },
+    {
+      "name": "heatpump manual pause persists",
+      "pass": true
+    },
+    {
+      "name": "heatpump reference",
+      "pass": true
+    },
+    {
+      "name": "heatpump related story opens",
+      "pass": true
+    },
+    {
+      "name": "heatpump story focus returns",
+      "pass": true
+    },
+    {
+      "name": "battery selected tab",
+      "pass": true
+    },
+    {
+      "name": "battery unique diagram",
+      "pass": true
+    },
+    {
+      "name": "battery flow steps",
+      "pass": true
+    },
+    {
+      "name": "battery model note",
+      "pass": true
+    },
+    {
+      "name": "battery manual pause persists",
+      "pass": true
+    },
+    {
+      "name": "battery reference",
+      "pass": true
+    },
+    {
+      "name": "battery related story opens",
+      "pass": true
+    },
+    {
+      "name": "battery story focus returns",
+      "pass": true
+    },
+    {
+      "name": "infrared selected tab",
+      "pass": true
+    },
+    {
+      "name": "infrared unique diagram",
+      "pass": true
+    },
+    {
+      "name": "infrared flow steps",
+      "pass": true
+    },
+    {
+      "name": "infrared model note",
+      "pass": true
+    },
+    {
+      "name": "infrared manual pause persists",
+      "pass": true
+    },
+    {
+      "name": "infrared reference",
+      "pass": true
+    },
+    {
+      "name": "infrared related story opens",
+      "pass": true
+    },
+    {
+      "name": "infrared story focus returns",
+      "pass": true
+    },
+    {
+      "name": "cryogenics selected tab",
+      "pass": true
+    },
+    {
+      "name": "cryogenics unique diagram",
+      "pass": true
+    },
+    {
+      "name": "cryogenics flow steps",
+      "pass": true
+    },
+    {
+      "name": "cryogenics model note",
+      "pass": true
+    },
+    {
+      "name": "cryogenics manual pause persists",
+      "pass": true
+    },
+    {
+      "name": "cryogenics reference",
+      "pass": true
+    },
+    {
+      "name": "cryogenics related story opens",
+      "pass": true
+    },
+    {
+      "name": "cryogenics story focus returns",
+      "pass": true
+    },
+    {
+      "name": "thermoelectric selected tab",
+      "pass": true
+    },
+    {
+      "name": "thermoelectric unique diagram",
+      "pass": true
+    },
+    {
+      "name": "thermoelectric flow steps",
+      "pass": true
+    },
+    {
+      "name": "thermoelectric model note",
+      "pass": true
+    },
+    {
+      "name": "thermoelectric manual pause persists",
+      "pass": true
+    },
+    {
+      "name": "thermoelectric reference",
+      "pass": true
+    },
+    {
+      "name": "thermoelectric related story opens",
+      "pass": true
+    },
+    {
+      "name": "thermoelectric story focus returns",
+      "pass": true
+    },
+    {
+      "name": "Application arrow key activates next",
+      "pass": true
+    },
+    {
+      "name": "Application End activates last",
+      "pass": true
+    },
+    {
+      "name": "Application Home activates first",
+      "pass": true
+    },
+    {
+      "name": "Application returns to concept",
+      "pass": true
+    },
+    {
+      "name": "Map return focus",
+      "pass": true
+    },
+    {
+      "name": "Lab cross link selects engine",
+      "pass": true
+    },
+    {
+      "name": "Motion resumes",
+      "pass": true
+    },
+    {
+      "name": "Reading pauses flow",
+      "pass": true
+    },
+    {
+      "name": "Flow resumes after reading",
+      "pass": true
+    },
+    {
+      "name": "Offscreen flow pauses",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 375",
+      "pass": true
+    },
+    {
+      "name": "Concept touch targets 375",
+      "pass": true
+    },
+    {
+      "name": "Person touch targets 375",
+      "pass": true
+    },
+    {
+      "name": "Application fits 375/power",
+      "pass": true
+    },
+    {
+      "name": "Application fits 375/heatpump",
+      "pass": true
+    },
+    {
+      "name": "Application fits 375/battery",
+      "pass": true
+    },
+    {
+      "name": "Application fits 375/infrared",
+      "pass": true
+    },
+    {
+      "name": "Application fits 375/cryogenics",
+      "pass": true
+    },
+    {
+      "name": "Application fits 375/thermoelectric",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 390",
+      "pass": true
+    },
+    {
+      "name": "Concept touch targets 390",
+      "pass": true
+    },
+    {
+      "name": "Person touch targets 390",
+      "pass": true
+    },
+    {
+      "name": "Application fits 390/power",
+      "pass": true
+    },
+    {
+      "name": "Application fits 390/heatpump",
+      "pass": true
+    },
+    {
+      "name": "Application fits 390/battery",
+      "pass": true
+    },
+    {
+      "name": "Application fits 390/infrared",
+      "pass": true
+    },
+    {
+      "name": "Application fits 390/cryogenics",
+      "pass": true
+    },
+    {
+      "name": "Application fits 390/thermoelectric",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 600",
+      "pass": true
+    },
+    {
+      "name": "Concept touch targets 600",
+      "pass": true
+    },
+    {
+      "name": "Person touch targets 600",
+      "pass": true
+    },
+    {
+      "name": "Application fits 600/power",
+      "pass": true
+    },
+    {
+      "name": "Application fits 600/heatpump",
+      "pass": true
+    },
+    {
+      "name": "Application fits 600/battery",
+      "pass": true
+    },
+    {
+      "name": "Application fits 600/infrared",
+      "pass": true
+    },
+    {
+      "name": "Application fits 600/cryogenics",
+      "pass": true
+    },
+    {
+      "name": "Application fits 600/thermoelectric",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 768",
+      "pass": true
+    },
+    {
+      "name": "Concept touch targets 768",
+      "pass": true
+    },
+    {
+      "name": "Person touch targets 768",
+      "pass": true
+    },
+    {
+      "name": "Application fits 768/power",
+      "pass": true
+    },
+    {
+      "name": "Application fits 768/heatpump",
+      "pass": true
+    },
+    {
+      "name": "Application fits 768/battery",
+      "pass": true
+    },
+    {
+      "name": "Application fits 768/infrared",
+      "pass": true
+    },
+    {
+      "name": "Application fits 768/cryogenics",
+      "pass": true
+    },
+    {
+      "name": "Application fits 768/thermoelectric",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 1024",
+      "pass": true
+    },
+    {
+      "name": "Concept touch targets 1024",
+      "pass": true
+    },
+    {
+      "name": "Person touch targets 1024",
+      "pass": true
+    },
+    {
+      "name": "Application fits 1024/power",
+      "pass": true
+    },
+    {
+      "name": "Application fits 1024/heatpump",
+      "pass": true
+    },
+    {
+      "name": "Application fits 1024/battery",
+      "pass": true
+    },
+    {
+      "name": "Application fits 1024/infrared",
+      "pass": true
+    },
+    {
+      "name": "Application fits 1024/cryogenics",
+      "pass": true
+    },
+    {
+      "name": "Application fits 1024/thermoelectric",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "Concept touch targets 1440",
+      "pass": true
+    },
+    {
+      "name": "Person touch targets 1440",
+      "pass": true
+    },
+    {
+      "name": "Application fits 1440/power",
+      "pass": true
+    },
+    {
+      "name": "Application fits 1440/heatpump",
+      "pass": true
+    },
+    {
+      "name": "Application fits 1440/battery",
+      "pass": true
+    },
+    {
+      "name": "Application fits 1440/infrared",
+      "pass": true
+    },
+    {
+      "name": "Application fits 1440/cryogenics",
+      "pass": true
+    },
+    {
+      "name": "Application fits 1440/thermoelectric",
+      "pass": true
+    },
+    {
+      "name": "Mobile map navigation",
+      "pass": true
+    },
+    {
+      "name": "Mobile menu closes on navigation",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion disables flow",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion control",
+      "pass": true
+    },
+    {
+      "name": "File URL sections work",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": []
+}
