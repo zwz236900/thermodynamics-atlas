@@ -150,7 +150,7 @@ body {background-image:radial-gradient(ellipse at 85% 13%,#e2e5d833,transparent 
 .reading-dialog {border-radius:9px;border:1px solid #bfc8af;box-shadow:0 4px 0 #c8ceba,0 40px 100px #061f1c66,inset 0 0 0 6px #f0f0e5}
 .reading-dialog::backdrop {background:#142b23a6;backdrop-filter:blur(7px)}
 
-@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+@media (hover:hover) {
   .exhibit-surface {transition:transform .65s cubic-bezier(.2,.65,.2,1),box-shadow .65s}
   .hero-art:hover .exhibit-surface {transform:rotateY(-2deg) rotateX(1deg) rotateZ(0);box-shadow:0 2px 0 #e7ecda,0 5px 0 #b4bea3,0 7px 0 #96a889,10px 29px 40px -17px #344a3b70,inset 0 0 0 6px #f9faf0}
 }
@@ -186,9 +186,7 @@ body {background-image:radial-gradient(ellipse at 85% 13%,#e2e5d833,transparent 
 @media (max-width:360px) {
   .carousel-card .event-quote {font-size:18px;margin-left:17px;max-width:54%}
 }
-@media (prefers-reduced-motion:reduce) {
-  .depth-wheel-spin{animation:none}.carousel-card{transition:none}.hero-art:hover .exhibit-surface{transform:rotateY(-7deg) rotateX(4deg) rotateZ(-1.5deg)}.primary-button:hover,.person-card:hover,.person-card:nth-child(2):hover{transform:none}
-}
+
 @media print {
   .timeline-arrows,.carousel-dots,.exhibit-ticket,.carousel-platform{display:none!important}.carousel-deck{height:auto}.carousel-stage{padding:0}.carousel-card{position:relative;inset:auto;transform:none!important;box-shadow:none;page-break-inside:avoid}.carousel-card[data-position]:not([data-position=active]){display:none}.lab-shell,.person-card,.laws-list{box-shadow:none}.person-card{padding:5px}.person-image{height:150px}
 }

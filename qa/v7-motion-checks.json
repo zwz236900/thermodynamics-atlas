@@ -1,0 +1,165 @@
+{
+  "checks": [
+    {
+      "name": "reduce: browser preference emulated",
+      "pass": true
+    },
+    {
+      "name": "reduce: autoplay enabled on fresh load",
+      "pass": true
+    },
+    {
+      "name": "reduce: carousel actually playing",
+      "pass": true
+    },
+    {
+      "name": "reduce: play button remains enabled",
+      "pass": true
+    },
+    {
+      "name": "reduce: card transitions retained",
+      "pass": true
+    },
+    {
+      "name": "reduce: no reduced effects notice",
+      "pass": true
+    },
+    {
+      "name": "reduce: carousel advances automatically",
+      "pass": true
+    },
+    {
+      "name": "reduce: manual carousel pause",
+      "pass": true
+    },
+    {
+      "name": "reduce: manual carousel resume",
+      "pass": true
+    },
+    {
+      "name": "reduce: engine autoplays",
+      "pass": true
+    },
+    {
+      "name": "reduce: engine time advances",
+      "pass": true
+    },
+    {
+      "name": "reduce: joule autoplays",
+      "pass": true
+    },
+    {
+      "name": "reduce: joule time advances",
+      "pass": true
+    },
+    {
+      "name": "reduce: equilibrium autoplays",
+      "pass": true
+    },
+    {
+      "name": "reduce: equilibrium time advances",
+      "pass": true
+    },
+    {
+      "name": "reduce: rumford autoplays",
+      "pass": true
+    },
+    {
+      "name": "reduce: rumford time advances",
+      "pass": true
+    },
+    {
+      "name": "reduce: manual lab pause",
+      "pass": true
+    },
+    {
+      "name": "reduce: manual lab resume",
+      "pass": true
+    },
+    {
+      "name": "reduce: experiment automatically repeats after observation interval",
+      "pass": true
+    },
+    {
+      "name": "no-preference: browser preference emulated",
+      "pass": true
+    },
+    {
+      "name": "no-preference: autoplay enabled on fresh load",
+      "pass": true
+    },
+    {
+      "name": "no-preference: carousel actually playing",
+      "pass": true
+    },
+    {
+      "name": "no-preference: play button remains enabled",
+      "pass": true
+    },
+    {
+      "name": "no-preference: card transitions retained",
+      "pass": true
+    },
+    {
+      "name": "no-preference: no reduced effects notice",
+      "pass": true
+    },
+    {
+      "name": "no-preference: carousel advances automatically",
+      "pass": true
+    },
+    {
+      "name": "no-preference: manual carousel pause",
+      "pass": true
+    },
+    {
+      "name": "no-preference: manual carousel resume",
+      "pass": true
+    },
+    {
+      "name": "no-preference: engine autoplays",
+      "pass": true
+    },
+    {
+      "name": "no-preference: engine time advances",
+      "pass": true
+    },
+    {
+      "name": "no-preference: joule autoplays",
+      "pass": true
+    },
+    {
+      "name": "no-preference: joule time advances",
+      "pass": true
+    },
+    {
+      "name": "no-preference: equilibrium autoplays",
+      "pass": true
+    },
+    {
+      "name": "no-preference: equilibrium time advances",
+      "pass": true
+    },
+    {
+      "name": "no-preference: rumford autoplays",
+      "pass": true
+    },
+    {
+      "name": "no-preference: rumford time advances",
+      "pass": true
+    },
+    {
+      "name": "no-preference: manual lab pause",
+      "pass": true
+    },
+    {
+      "name": "no-preference: manual lab resume",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

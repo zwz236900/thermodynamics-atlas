@@ -1,7 +1,6 @@
 'use strict';
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 const events = [
   {year:'1798',label:'热质说的裂痕',tag:'01 / 从实验出发',title:'摩擦，能不断制造热吗？',summary:'伦福德在火炮镗孔中观察到持续的摩擦生热。如果热是一种储量有限的“流体”，源源不断的热又从何而来？这道裂痕，并没有立刻推翻旧理论。',image:'rumford',quote:'只要摩擦继续，<br>热就继续产生。',caption:'伦福德的实验提出了一个难题',paragraphs:['在热力学建立以前，热质说把热解释为一种可以在物体之间流动的、无重量的物质。热从高温物体流向低温物体，在这个框架中被理解为“热质”的转移。','1798 年，伦福德发表了对炮管镗孔过程中生热的研究。摩擦持续发生时，热似乎也能持续产生。这使“热质来自哪里”成为旧理论必须回答的问题。','实验提供了挑战，却没有立即使所有人放弃热质说。后来的卡诺仍在这一理论背景中研究热机。这提醒我们：新证据出现与旧解释退出，常常并不同步。']},
@@ -46,25 +45,25 @@ $('#timeline-track').innerHTML=events.map((event,index)=>`<button class="event-b
 $('#carousel-dots').innerHTML=events.map((event,index)=>`<button class="carousel-dot" data-dot="${index}" aria-label="第 ${index+1} 个时刻，${event.year}" aria-pressed="${index===0}"><span></span></button>`).join('');
 deck.innerHTML=events.map((event,index)=>`<article class="event-panel carousel-card" data-slide="${index}" data-visual="${eventVisuals[index]}" role="group" aria-roledescription="展卡" aria-label="${index+1} / ${events.length}，${event.year}，${event.title}" aria-hidden="true" inert><div class="event-copy"><span class="event-tag"><span class="tiny-dot"></span>${event.tag}</span><span class="event-archive-label">ARCHIVE / ${String(index+1).padStart(2,'0')}</span><h3>${event.title}</h3><p>${event.summary}</p><button class="event-read" data-read="${index}">阅读这个故事 <span aria-hidden="true">↗</span></button><div class="card-bottom-line"><span>THOUGHT · EVIDENCE · CHANGE</span><span>${event.year}</span></div></div><div class="event-art"><span class="event-year-watermark" aria-hidden="true">${event.year}</span><div class="event-orbit" aria-hidden="true"></div>${event.image?`<div class="portrait-mount"><img class="event-portrait" src="assets/${event.image}.webp" alt="" width="270" height="342"></div>`:`<div class="idea-object idea-${eventVisuals[index]}" aria-hidden="true"><span></span><span></span><span></span></div>`}<div class="event-quote">${event.formula?`<span class="event-formula">${event.formula}</span>`:''}${event.quote}<small>${event.caption}</small></div><span class="event-art-number" aria-hidden="true">${String(index+1).padStart(2,'0')} / COLLECTION</span></div></article>`).join('');
 
-let tourEnabled=!reducedMotion.matches,tourTimer=0,tourFrame=0,tourInView=false,tourHovered=false;
+let tourEnabled=true,tourTimer=0,tourFrame=0,tourInView=false,tourHovered=false;
 const tourDuration=7200;
 const playButton=$('#carousel-play');
 function clearTourClock(){clearTimeout(tourTimer);cancelAnimationFrame(tourFrame);tourTimer=0;tourFrame=0;playButton.style.setProperty('--tour-progress','0');}
 function updateTourControl(){
-  playButton.disabled=reducedMotion.matches;
+  playButton.disabled=false;
   playButton.setAttribute('aria-pressed',String(tourEnabled));
-  playButton.setAttribute('aria-label',reducedMotion.matches?'已启用减少动态效果，请手动翻阅':tourEnabled?'暂停自动轮播':'开始自动轮播');
-  $('#carousel-play-label').textContent=reducedMotion.matches?'手动翻阅':tourEnabled?'暂停漫游':'自动漫游';
+  playButton.setAttribute('aria-label',tourEnabled?'暂停自动轮播':'开始自动轮播');
+  $('#carousel-play-label').textContent=tourEnabled?'暂停漫游':'自动漫游';
   $('.carousel-play-icon').textContent=tourEnabled?'Ⅱ':'▷';
   deck.setAttribute('aria-live',tourEnabled?'off':'polite');
   $('#event-count').setAttribute('aria-live',tourEnabled?'off':'polite');
-  $('#carousel-status').textContent=reducedMotion.matches?'已减少动态效果，点击年份或箭头翻阅':tourEnabled?(tourHovered?'鼠标停留时暂停，移开后继续':'每 7 秒，沿着历史向前一步'):'左右翻阅，让思想接着向前';
+  $('#carousel-status').textContent=tourEnabled?(tourHovered?'鼠标停留时暂停，移开后继续':'每 7 秒，沿着历史向前一步'):'左右翻阅，让思想接着向前';
 }
 function scheduleTour(){
   clearTourClock();updateTourControl();
-  const running=tourEnabled&&tourInView&&!tourHovered&&!document.hidden&&!dialog.open&&!reducedMotion.matches;
+  const running=tourEnabled&&tourInView&&!tourHovered&&!document.hidden&&!dialog.open;
   carousel.dataset.tourState=running?'playing':tourEnabled?'paused':'stopped';
-  carousel.dataset.pauseReason=!tourEnabled?'manual':!tourInView?'offscreen':tourHovered?'hover':document.hidden?'background':dialog.open?'reading':reducedMotion.matches?'reduced-motion':'none';
+  carousel.dataset.pauseReason=!tourEnabled?'manual':!tourInView?'offscreen':tourHovered?'hover':document.hidden?'background':dialog.open?'reading':'none';
   if(!running)return;
   const started=performance.now();
   const progress=now=>{playButton.style.setProperty('--tour-progress',String(Math.min((now-started)/tourDuration,1)));tourFrame=requestAnimationFrame(progress);};
@@ -90,7 +89,7 @@ function selectEvent(index,scroll=false){
   $$('.carousel-dot').forEach((button,i)=>button.setAttribute('aria-pressed',String(i===eventIndex)));
   $('#event-count').textContent=`${String(eventIndex+1).padStart(2,'0')} / ${events.length}`;
   $('#event-count').setAttribute('aria-label',`第 ${eventIndex+1} 个时刻，共 ${events.length} 个`);
-  if(scroll){const button=$(`.event-button[data-event="${eventIndex}"]`),track=$('#timeline-track');track.scrollTo({left:button.offsetLeft-track.offsetLeft-track.clientWidth/2+button.clientWidth/2,behavior:reducedMotion.matches?'auto':'smooth'});}
+  if(scroll){const button=$(`.event-button[data-event="${eventIndex}"]`),track=$('#timeline-track');track.scrollTo({left:button.offsetLeft-track.offsetLeft-track.clientWidth/2+button.clientWidth/2,behavior:'smooth'});}
 }
 function browseTo(index){stopTour();selectEvent(index,true);}
 $('#timeline-track').addEventListener('click',e=>{const button=e.target.closest('[data-event]');if(button)browseTo(Number(button.dataset.event));});
@@ -98,10 +97,10 @@ $('#carousel-dots').addEventListener('click',e=>{const button=e.target.closest('
 $('#event-prev').addEventListener('click',()=>browseTo(eventIndex-1));
 $('#event-next').addEventListener('click',()=>browseTo(eventIndex+1));
 deck.addEventListener('click',e=>{const button=e.target.closest('[data-read]');if(!button)return;const event=events[Number(button.dataset.read)];openReading(event.title,`${event.year} / ${event.label}`,event.paragraphs.map(p=>`<p>${p}</p>`).join(''),button);});
-playButton.addEventListener('click',()=>{if(reducedMotion.matches)return;tourEnabled=!tourEnabled;scheduleTour();});
+playButton.addEventListener('click',()=>{tourEnabled=!tourEnabled;scheduleTour();});
 carousel.addEventListener('mouseenter',()=>{tourHovered=true;scheduleTour();});
 carousel.addEventListener('mouseleave',()=>{tourHovered=false;scheduleTour();});
-carousel.addEventListener('focusin',()=>{if(tourEnabled)stopTour();});
+carousel.addEventListener('focusin',e=>{if(tourEnabled&&!e.target.closest('#carousel-play'))stopTour();});
 carousel.addEventListener('keydown',e=>{
   if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key)||e.target.closest('#carousel-play'))return;
   e.preventDefault();let next=eventIndex;
@@ -114,7 +113,6 @@ $('#carousel-stage').addEventListener('pointerup',e=>{if(!touchStart)return;cons
 $('#carousel-stage').addEventListener('pointercancel',()=>touchStart=null);
 new IntersectionObserver(entries=>{tourInView=entries[0].isIntersecting;scheduleTour();},{threshold:.35}).observe(carousel);
 document.addEventListener('visibilitychange',scheduleTour);
-reducedMotion.addEventListener('change',()=>{if(reducedMotion.matches)stopTour();else scheduleTour();});
 selectEvent(0);updateTourControl();
 
 document.addEventListener('click',e=>{

@@ -35,4 +35,3 @@
   .map-lines path{stroke-width:1.1;opacity:.13}
   .map-lines path.active{stroke-width:2;opacity:.9}
 }
-@media(prefers-reduced-motion:reduce){.energy-dash,.map-lines path.active{animation:none}.map-lines path,.concept-node,.map-person{transition:none}}

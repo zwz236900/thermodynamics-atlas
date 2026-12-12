@@ -54,6 +54,10 @@
 
 验证：`node qa/v6-mobile-check.mjs` 检查移动端动画、关系图完整性、连线定位、触摸操作和 320–1440 px 布局；`node qa/v6-check.mjs` 检查原有关系图、应用、故事与交互。
 
+## 默认完整动态效果（v7）
+
+按用户明确要求，网页不再依据系统或浏览器的 `prefers-reduced-motion` 自动关闭轮播、实验、首页机械联动、关系连线和应用能量流。全部默认播放，原有手动暂停、阅读时暂停与后台暂停继续生效。修改前保存标签 `v6-before-motion-default`。旧版本说明中的减少动态效果行为仅适用于旧版。
+
 ## GitHub Pages 发布地址
 
 线上地址：https://zwz236900.github.io/thermodynamics-atlas/
