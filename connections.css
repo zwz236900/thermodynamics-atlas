@@ -11,6 +11,13 @@
 .map-lines{pointer-events:none}
 .map-lines path.active{stroke-dasharray:9 7;animation:thought-flow 3s linear infinite;filter:drop-shadow(0 0 3px #c39a5b66)}
 @keyframes thought-flow{to{stroke-dashoffset:-48}}
+.device-label{paint-order:stroke;stroke:#214936;stroke-width:3px;stroke-linejoin:round}
+.application-svg .device-detail{font-size:13px}
+.device-shaft{stroke:#bdc5a1;stroke-width:9px;fill:none}.device-shaft-shine{stroke:#ecdfbc;stroke-width:3px;fill:none}
+.device-flow{--flow-color:#edbb82}.flow-cold{--flow-color:#a2d9d6}.flow-fluid{--flow-color:#bdd8b3}.flow-work{--flow-color:#ead8a4}.flow-electric{--flow-color:#f0dc91}.flow-signal{--flow-color:#cbbcef}
+.device-flow .energy-pipe{stroke:var(--flow-color)}.device-flow .energy-dash{stroke:var(--flow-color);stroke-width:3;stroke-dasharray:3 18}
+.application-art-caption{flex-wrap:wrap;overflow-wrap:anywhere}.application-art-caption>span{min-width:0}
+@media(max-width:600px){.application-svg .device-label{font-size:20px}.application-svg .device-detail{font-size:18px}.application-svg .device-block .device-detail{font-size:17px}}
 @media(max-width:800px){
   .thought-map{padding:18px 10px}
   .map-plane{height:730px;aspect-ratio:auto}

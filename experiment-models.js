@@ -121,16 +121,16 @@ const ExperimentStory = (() => {
   function cycle() {
     const colors=['#e3b278','#c6bded','#e3b278','#c6bded'];
     const names=['A → B  等温膨胀','B → C  绝热膨胀','C → D  等温压缩','D → A  绝热压缩'];
-    const chart=`<svg id="cycle-chart" class="cycle-chart" viewBox="0 0 540 385" role="img" aria-label="卡诺循环 p–V 图，线性坐标；四段过程均为实线，按 A B C D A 顺时针运行"><defs><marker id="pv-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M1 1L8 5L1 9Z" fill="context-stroke"/></marker></defs>
+    const chart=`<svg id="cycle-chart" class="cycle-chart" viewBox="0 0 540 385" role="img" aria-label="卡诺循环 p–V 图，线性坐标；等温实线、绝热虚线，按 A B C D A 顺时针运行"><defs><marker id="pv-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M1 1L8 5L1 9Z" fill="context-stroke"/></marker></defs>
       ${label(34,23,'完整循环 / p–V 图')}${label(316,23,'线性坐标 · 相对单位')}
       ${[.25,.5,.75,1].map(p=>`<path d="M64 ${346-p*284}H506" class="pv-grid"/>${label(26,350-p*284,p.toFixed(2),'pv-tick')}`).join('')}
       ${[1,2,3,4,5,6].map(j=>{const v=maxVolume()*j/6;return label(57+v*442/maxVolume(),365,v.toFixed(1),'pv-tick');}).join('')}
-      <path d="M64 42V346H511" class="pv-axis"/>${label(46,40,'p')}${label(513,367,'V')}${label(45,365,'0','pv-tick')}
+      <path d="M64 42V346H511" class="pv-axis"/>${label(46,40,'p')}${label(521,378,'V')}${label(45,365,'0','pv-tick')}
       <path id="pv-isotherm-hot" d="${isotherm(cycleModel.hot)}" fill="none" stroke="#e3b278" stroke-opacity=".55" stroke-width="1.2"/>
       <path id="pv-isotherm-cold" d="${isotherm(cycleModel.cold)}" fill="none" stroke="#e3b278" stroke-opacity=".55" stroke-width="1.2"/>
-      ${label(449,346-284/maxVolume()-13,cycleModel.hot+' K','pv-temperature-label')}${label(449,346-284*(cycleModel.cold/cycleModel.hot)/maxVolume()+19,cycleModel.cold+' K','pv-temperature-label')}
+      ${label(420,346-284/(maxVolume()*(420-64)/442)-12,cycleModel.hot+' K','pv-temperature-label')}${label(420,346-284*(cycleModel.cold/cycleModel.hot)/(maxVolume()*(420-64)/442)+25,cycleModel.cold+' K','pv-temperature-label')}
       <path d="${[0,1,2,3].map((j)=>curve(j).replace(/^M/,j?'L':'M')).join('')}Z" fill="#c6bc781c" stroke="none"/>
-      ${[0,1,2,3].map(j=>`<path id="pv-${j}" data-family="${j%2?'adiabatic':'isothermal'}" d="${curve(j)}" fill="none" stroke="${colors[j]}" stroke-width="3" stroke-linejoin="round"/>`).join('')}
+      ${[0,1,2,3].map(j=>`<path id="pv-${j}" data-family="${j%2?'adiabatic':'isothermal'}" d="${curve(j)}" fill="none" stroke="${colors[j]}" ${j%2?'stroke-dasharray="8 5"':''} stroke-width="3" stroke-linejoin="round"/>`).join('')}
       ${[0,1,2,3].map(j=>{
         const points=Array.from({length:9},(_,n)=>graphPoint(cycleState(j,.43+.12*n/8)));
         return `<path id="pv-direction-${j}" d="${points.map((a,n)=>`${n?'L':'M'}${a.join(' ')}`).join(' ')}" fill="none" stroke="${colors[j]}" stroke-width="2" marker-end="url(#pv-arrow)"/>`;
@@ -138,7 +138,7 @@ const ExperimentStory = (() => {
       ${[0,1,2,3].map(j=>{const[x,y]=graphPoint(cycleState(j,.12)),offsets=[[8,-10],[8,-10],[8,22],[-23,17]];return `<circle cx="${x}" cy="${y}" r="3.5" fill="${colors[j]}"/>${label(x+offsets[j][0],y+offsets[j][1],['A','B','C','D'][j],'pv-state-label')}`;}).join('')}
       <circle id="pv-point" r="5" fill="#fff0cc" stroke="#14241f" stroke-width="2"/>
       </svg>`;
-    const legend=`<div class="pv-legend">${names.map((name,j)=>`<div id="pv-legend-${j}"><span style="border-color:${colors[j]};border-top-style:solid" aria-hidden="true"></span>${name}</div>`).join('')}</div>`;
+    const legend=`<div class="pv-legend">${names.map((name,j)=>`<div id="pv-legend-${j}"><span style="border-color:${colors[j]};border-top-style:${j%2?'dashed':'solid'}" aria-hidden="true"></span>${name}</div>`).join('')}</div>`;
     return `<div class="cycle-visual">${chart}${legend}<div class="cycle-state"><span id="cycle-temperature">T = 600 K</span><span id="cycle-volume">V = 1.00</span><span id="cycle-exchange">吸热 · 对外做功</span></div><p class="cycle-formula" id="cycle-formula"></p></div>`;
   }
   function balance() {
@@ -164,10 +164,10 @@ const ExperimentStory = (() => {
       <path d="M158 259Q202 250 244 260T333 259" stroke="#8bbcb8" fill="none"/>
       <g id="water-ripples" fill="none" stroke="#8bbcb8" opacity="0"><ellipse cx="245" cy="285" rx="76" ry="18"/><ellipse cx="245" cy="285" rx="52" ry="11"/></g>
       <g id="paddle-blades"></g><path d="M245 260V356" stroke="#d3c7a0" stroke-width="5"/>
-      <path d="M316 263V346" stroke="#e1ddc5" stroke-width="7"/><path id="thermometer" d="M316 344V321" stroke="#d4a26e" stroke-width="3"/><circle cx="316" cy="349" r="7" fill="#d4a26e"/>
+      <path d="M328 263V346" stroke="#e1ddc5" stroke-width="7"/><path id="thermometer" d="M328 344V321" stroke="#d4a26e" stroke-width="3"/><circle cx="328" cy="349" r="7" fill="#d4a26e"/>
       
       
-      <circle cx="434" cy="133" r="60" fill="#1b3027" stroke="#8a9d80"/><g id="paddle-top"><path d="M386 133H482M434 85V181" stroke="#cdbb91" stroke-width="7"/><circle cx="434" cy="133" r="6" fill="#e2c594"/></g>
+      <circle cx="434" cy="133" r="60" fill="#1b3027" stroke="#8a9d80"/><g id="paddle-top"><path d="M386 133H482M434 85V181" stroke="#cdbb91" stroke-width="7"/><circle cx="434" cy="133" r="6" fill="#e2c594"/></g><text x="434" y="225" text-anchor="middle" class="label">俯视：与卷筒同轴</text>
       ${label(386,49,'桨轮俯视图')}`+finish('绳索释放长度与转角成正比 · 高度按比例压缩');
   }
   function jouleBalance() {
@@ -259,7 +259,7 @@ const ExperimentStory = (() => {
         attr('paddle-top','transform',`rotate(${angle*180/Math.PI} 434 133)`);
         byId('paddle-blades').innerHTML=[0,Math.PI/2].map(a=>{const dx=Math.cos(angle+a)*69,dy=Math.sin(angle+a)*15;return `<path d="M${245-dx} ${321-dy}L${245+dx} ${321+dy}" stroke="#d0be93" stroke-width="8"/>`;}).join('');
         attr('water-ripples','opacity',i===1?.5:0);
-        const temperature=20+delta*progress;text('water-temp-label',`${temperature.toFixed(2)} °C`);text('joule-work',`${(energy*progress).toFixed(1)} J`);attr('thermometer','d',`M316 344V${321-(temperature-20)*45}`);
+        const temperature=20+delta*progress;text('water-temp-label',`${temperature.toFixed(2)} °C`);text('joule-work',`${(energy*progress).toFixed(1)} J`);attr('thermometer','d',`M328 344V${321-(temperature-20)*45}`);
         read=`下落 ${(settings.height*progress).toFixed(2)} / ${settings.height.toFixed(1)} m · 输入 ${(energy*progress).toFixed(1)} J${i>=2?' · 下落已结束':''}`;
       }else{
         text('potential-energy',`${energy.toFixed(1)} J`);text('water-energy',`${energy.toFixed(1)} J`);

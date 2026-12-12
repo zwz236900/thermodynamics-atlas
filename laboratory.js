@@ -76,7 +76,7 @@
   // One angle drives both flywheel faces, the crank pin, connecting rod and crosshead.
   const hero=document.querySelector('.hero-art'),wheels=[...document.querySelectorAll('.depth-wheel-spin')];
   let heroVisible=true,heroFrame=0,angle=0,heroLast=0;
-  const point=(x,y)=>[232+.86*x,256+y-.1584*x];
+  const point=(x,y)=>[232+.86*x,256+y-Math.tan(Math.PI/20)*.86*x];
   const set=(id,key,value)=>get(id).setAttribute(key,value);
   function drawHero(){
     const r=48,L=148,x=r*Math.cos(angle),y=r*Math.sin(angle),sx=x+Math.sqrt(L*L-y*y);
