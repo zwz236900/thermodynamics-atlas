@@ -1,0 +1,1242 @@
+{
+  "checks": [
+    {
+      "name": "Hero crank radius, rigid connecting rod and slider alignment",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Cycle continuity 600/400",
+      "pass": true
+    },
+    {
+      "name": "Ideal gas law 600/400",
+      "pass": true
+    },
+    {
+      "name": "Adiabatic invariants 600/400",
+      "pass": true
+    },
+    {
+      "name": "Expansion and compression directions 600/400",
+      "pass": true
+    },
+    {
+      "name": "Positive net work and Carnot efficiency 600/400",
+      "pass": true
+    },
+    {
+      "name": "Cycle continuity 450/440",
+      "pass": true
+    },
+    {
+      "name": "Ideal gas law 450/440",
+      "pass": true
+    },
+    {
+      "name": "Adiabatic invariants 450/440",
+      "pass": true
+    },
+    {
+      "name": "Expansion and compression directions 450/440",
+      "pass": true
+    },
+    {
+      "name": "Positive net work and Carnot efficiency 450/440",
+      "pass": true
+    },
+    {
+      "name": "Cycle continuity 900/300",
+      "pass": true
+    },
+    {
+      "name": "Ideal gas law 900/300",
+      "pass": true
+    },
+    {
+      "name": "Adiabatic invariants 900/300",
+      "pass": true
+    },
+    {
+      "name": "Expansion and compression directions 900/300",
+      "pass": true
+    },
+    {
+      "name": "Positive net work and Carnot efficiency 900/300",
+      "pass": true
+    },
+    {
+      "name": "Cycle continuity 450/300",
+      "pass": true
+    },
+    {
+      "name": "Ideal gas law 450/300",
+      "pass": true
+    },
+    {
+      "name": "Adiabatic invariants 450/300",
+      "pass": true
+    },
+    {
+      "name": "Expansion and compression directions 450/300",
+      "pass": true
+    },
+    {
+      "name": "Positive net work and Carnot efficiency 450/300",
+      "pass": true
+    },
+    {
+      "name": "Cycle continuity 900/440",
+      "pass": true
+    },
+    {
+      "name": "Ideal gas law 900/440",
+      "pass": true
+    },
+    {
+      "name": "Adiabatic invariants 900/440",
+      "pass": true
+    },
+    {
+      "name": "Expansion and compression directions 900/440",
+      "pass": true
+    },
+    {
+      "name": "Positive net work and Carnot efficiency 900/440",
+      "pass": true
+    },
+    {
+      "name": "Cycle chart labels fit extreme temperatures 320/450/440",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Cycle chart labels fit extreme temperatures 390/450/440",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Cycle chart labels fit extreme temperatures 1440/450/440",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Cycle chart labels fit extreme temperatures 320/900/300",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Cycle chart labels fit extreme temperatures 390/900/300",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Cycle chart labels fit extreme temperatures 1440/900/300",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Cycle chart labels fit extreme temperatures 320/600/400",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Cycle chart labels fit extreme temperatures 390/600/400",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Cycle chart labels fit extreme temperatures 1440/600/400",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/engine/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/engine/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/engine/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/engine/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/engine/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/joule/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/joule/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/joule/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/joule/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/joule/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/equilibrium/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/equilibrium/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/equilibrium/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/equilibrium/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 320/equilibrium/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Application labels fit 320/power",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 320/power",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 320/heatpump",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 320/heatpump",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 320/battery",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 320/battery",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 320/infrared",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 320/infrared",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 320/cryogenics",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 320/cryogenics",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 320/thermoelectric",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 320/thermoelectric",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "No page overflow 320",
+      "pass": true
+    },
+    {
+      "name": "Lab labels inside SVG 375/engine/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/engine/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/engine/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/engine/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/engine/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/joule/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/joule/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/joule/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/joule/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/joule/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/equilibrium/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/equilibrium/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/equilibrium/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/equilibrium/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 375/equilibrium/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Application labels fit 375/power",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 375/power",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 375/heatpump",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 375/heatpump",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 375/battery",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 375/battery",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 375/infrared",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 375/infrared",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 375/cryogenics",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 375/cryogenics",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 375/thermoelectric",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 375/thermoelectric",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "No page overflow 375",
+      "pass": true
+    },
+    {
+      "name": "Lab labels inside SVG 390/engine/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/engine/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/engine/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/engine/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/engine/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/joule/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/joule/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/joule/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/joule/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/joule/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/equilibrium/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/equilibrium/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/equilibrium/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/equilibrium/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 390/equilibrium/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Application labels fit 390/power",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 390/power",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 390/heatpump",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 390/heatpump",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 390/battery",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 390/battery",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 390/infrared",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 390/infrared",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 390/cryogenics",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 390/cryogenics",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 390/thermoelectric",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 390/thermoelectric",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "No page overflow 390",
+      "pass": true
+    },
+    {
+      "name": "Lab labels inside SVG 600/engine/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/engine/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/engine/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/engine/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/engine/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/joule/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/joule/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/joule/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/joule/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/joule/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/equilibrium/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/equilibrium/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/equilibrium/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/equilibrium/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 600/equilibrium/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Application labels fit 600/power",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 600/power",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 600/heatpump",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 600/heatpump",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 600/battery",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 600/battery",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 600/infrared",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 600/infrared",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 600/cryogenics",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 600/cryogenics",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 600/thermoelectric",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 600/thermoelectric",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "No page overflow 600",
+      "pass": true
+    },
+    {
+      "name": "Lab labels inside SVG 768/engine/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/engine/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/engine/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/engine/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/engine/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/joule/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/joule/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/joule/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/joule/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/joule/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/equilibrium/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/equilibrium/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/equilibrium/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/equilibrium/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 768/equilibrium/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Application labels fit 768/power",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 768/power",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 768/heatpump",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 768/heatpump",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 768/battery",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 768/battery",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 768/infrared",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 768/infrared",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 768/cryogenics",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 768/cryogenics",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 768/thermoelectric",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 768/thermoelectric",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "No page overflow 768",
+      "pass": true
+    },
+    {
+      "name": "Lab labels inside SVG 1440/engine/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/engine/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/engine/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/engine/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/engine/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/joule/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/joule/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/joule/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/joule/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/joule/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/equilibrium/0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/equilibrium/0.26",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/equilibrium/0.48",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/equilibrium/0.74",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Lab labels inside SVG 1440/equilibrium/1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Application labels fit 1440/power",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 1440/power",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 1440/heatpump",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 1440/heatpump",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 1440/battery",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 1440/battery",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 1440/infrared",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 1440/infrared",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 1440/cryogenics",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 1440/cryogenics",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels fit 1440/thermoelectric",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "Application labels separate 1440/thermoelectric",
+      "pass": true,
+      "detail": {
+        "out": [],
+        "overlap": []
+      }
+    },
+    {
+      "name": "No page overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "Heat pump has all four connected fluid legs",
+      "pass": true
+    },
+    {
+      "name": "Heat pump input work goes to compressor",
+      "pass": true
+    },
+    {
+      "name": "Electron circuit starts at negative and ends at positive terminal",
+      "pass": true
+    },
+    {
+      "name": "Joule energy and temperature agree h=1",
+      "pass": true
+    },
+    {
+      "name": "Joule energy and temperature agree h=2",
+      "pass": true
+    },
+    {
+      "name": "Joule energy and temperature agree h=4",
+      "pass": true
+    },
+    {
+      "name": "Conduction energy conserved and hot side remains warmer",
+      "pass": true
+    },
+    {
+      "name": "Total entropy increases throughout conduction",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": []
+}

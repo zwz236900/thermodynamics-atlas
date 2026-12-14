@@ -10,12 +10,6 @@ const ExperimentStory = (() => {
   const text = (id,value) => { if(byId(id))byId(id).textContent=value; };
   const phase = (title,seconds,explanation) => ({title,seconds,explanation});
   const phaseSets = {
-    rumford: [
-      phase('先看装置',6,'金属筒可以绕水平轴转动；钝镗头由支架固定，开始时尚未压紧。'),
-      phase('压紧接触面',6,'先把钝镗头压向筒底。接触建立，但没有相对运动时，还没有这项摩擦输入。'),
-      phase('驱动金属筒',10,'外部动力使金属筒转动，固定镗头与筒底摩擦。机械功持续输入，接触区生热。'),
-      phase('停机后观察',8,'停止驱动，转动和摩擦输入停止；筒体不会立即恢复原温。这一观察支持机械运动与生热的联系。')
-    ],
     carnot: [
       phase('确定观察范围',6,'先把循环热机看作一个整体。内部工质每完成一轮循环，都回到初态。'),
       phase('吸热并输出净功',8,'热机从高温热源吸热。循环期间，膨胀输出功，压缩也需要功；两者之差才是净功。'),
@@ -69,22 +63,6 @@ const ExperimentStory = (() => {
   const line = (d,id='',kind='warm')=>`<path ${id?`id="${id}"`:''} d="${d}" fill="none" stroke="${kind==='cool'?'#8bbcb8':'#d4a26e'}" stroke-width="2.5" marker-end="url(#heat-arrow)"/>`;
   const finish = caption => `</svg><div class="scene-readout" id="scene-readout" aria-live="off"></div>`;
   const label = (x,y,t,cls='label')=>`<text x="${x}" y="${y}" class="${cls}">${t}</text>`;
-  function rumford() {
-    return svg('伦福德摩擦生热实验：固定钝镗头压向旋转金属筒底，先接触再转动，最后停机观察')+
-    label(28,34,'1798 / 摩擦生热实验')+label(28,58,'功能示意 · 省略原装置完整传动')+
-    `<path d="M28 369H516M100 369V277M357 369V277" class="fine"/><path d="M171 204H378V286H171Z" fill="url(#metal)" stroke="#c9b48a" stroke-width="2"/><ellipse cx="171" cy="245" rx="23" ry="41" fill="#1c3028" stroke="#c9b48a" stroke-width="2"/><path d="M167 222H330V267H167" fill="#14241f" stroke="#9eac90" stroke-dasharray="5 4"/><path d="M330 208V282" stroke="#d4a26e" stroke-width="8"/>
-    <g id="barrel-mark"><path id="barrel-seam" d="M171 204H378" stroke="#e1c898" stroke-width="3"/><circle id="barrel-tracer" cx="171" cy="204" r="3.5" fill="#efc584"/></g>
-    <path d="M151 245H493" stroke="#b3c1a0" stroke-width="1" stroke-dasharray="4 5" opacity=".45"/>
-    <g id="borer-support"><path d="M56 255V369M40 369H82" stroke="#8c9b83" stroke-width="5"/><rect x="44" y="234" width="24" height="22" fill="#354c3c" stroke="#a4b18f"/></g>
-    <g id="fixed-borer"><path d="M23 245H307" stroke="#c7c4a3" stroke-width="8"/><path d="M307 231V259" stroke="#e9d2a4" stroke-width="7"/></g>
-    <ellipse id="friction-contact" cx="326" cy="245" rx="5" ry="19" fill="#e5b170" opacity="0"/>
-    <path id="drive-shaft" d="M378 245H452" stroke="#bdb38e" stroke-width="9"/>
-    <g id="drive-wheel" data-angle="0"><ellipse cx="452" cy="245" rx="20" ry="41" class="copper"/><path id="drive-spokes" d="M452 204V286M432 245H472" class="copper"/><circle id="wheel-tracer" cx="452" cy="204" r="3.5" fill="#efc584"/><circle cx="452" cy="245" r="5" fill="#d3b781"/></g>
-    ${line('M458 187C486 190 494 259 470 280','drive-arrow')}
-    ${label(372,155,'同轴传动 · 外部驱动')}${label(29,314,'镗头压紧后保持不转')}${label(200,177,'金属筒绕水平轴转动')}
-    <path d="M329 289V316H258" class="fine"/>${label(192,337,'筒底接触面')}
-    <rect x="28" y="407" width="267" height="10" fill="#354a3b"/><rect id="warmth-bar" x="28" y="407" width="0" height="10" fill="#d4a26e"/>${label(28,443,'温度变化：定性示意，无原始数值')}`+finish('固定镗头 × 旋转金属筒 · 温度不随停机瞬间复原');
-  }
   function engine() {
     return svg('热机完整循环的能量关系：高温热源输入，循环装置输出净功并向低温热源排热')+
       `<rect x="40" y="66" width="190" height="66" class="hot-fill"/>${label(63,94,'高温热源 Tₕ')}${label(63,116,'温度维持不变')}
@@ -152,7 +130,7 @@ const ExperimentStory = (() => {
       ${label(290,360,'完整循环：ΔU = 0')}${label(290,390,'输入 = 输出功 + 排热')}${label(30,452,'温度须用 K · 相对能量单位 · 可逆上限')}`+finish('柱形宽度随计算结果同步 · 比较完整循环');
   }
   function joule() {
-    return `<div class="apparatus-readings"><div><span>水温</span><strong id="water-temp-label">20.00 °C</strong></div><div><span>输入功</span><strong id="joule-work">0.0 J</strong></div></div>`+svg('单次重物下降驱动竖轴桨轮：绳索、卷筒、桨叶与温升由同一输入功控制').replace('0 0 540 480','0 0 540 435')+
+    return `<div class="apparatus-readings"><div><span>水温</span><strong id="water-temp-label">20.00 °C</strong></div><div><span>输入功</span><strong id="joule-work">0.0 J</strong></div></div>`+svg('单次重物下降驱动竖轴桨轮：绳索、卷筒、桨叶与温升由同一输入功控制').replace('0 0 540 480','20 35 345 400')+
 
       `<path d="M34 419H350M60 419V93H289V419" class="fine"/>
       <circle cx="100" cy="108" r="18" fill="#294438" stroke="#c2b088" stroke-width="3"/><path d="M100 90H245" stroke="#c7bb90" stroke-width="2"/>
@@ -163,12 +141,11 @@ const ExperimentStory = (() => {
       <path d="M150 236V365Q245 400 340 365V236" fill="#3e6660" fill-opacity=".4" stroke="#c7bb90" stroke-width="2"/><ellipse cx="245" cy="236" rx="95" ry="25" fill="#19352c" stroke="#c7bb90"/>
       <path d="M158 259Q202 250 244 260T333 259" stroke="#8bbcb8" fill="none"/>
       <g id="water-ripples" fill="none" stroke="#8bbcb8" opacity="0"><ellipse cx="245" cy="285" rx="76" ry="18"/><ellipse cx="245" cy="285" rx="52" ry="11"/></g>
-      <g id="paddle-blades"></g><path d="M245 260V356" stroke="#d3c7a0" stroke-width="5"/>
+      <g id="paddle-blades" stroke="#d0be93" stroke-width="8" stroke-linecap="round"><path id="paddle-blade-0"/><path id="paddle-blade-1"/></g><path d="M245 260V356" stroke="#d3c7a0" stroke-width="5"/>
       <path d="M328 263V346" stroke="#e1ddc5" stroke-width="7"/><path id="thermometer" d="M328 344V321" stroke="#d4a26e" stroke-width="3"/><circle cx="328" cy="349" r="7" fill="#d4a26e"/>
       
       
-      <circle cx="434" cy="133" r="60" fill="#1b3027" stroke="#8a9d80"/><g id="paddle-top"><path d="M386 133H482M434 85V181" stroke="#cdbb91" stroke-width="7"/><circle cx="434" cy="133" r="6" fill="#e2c594"/></g><text x="434" y="225" text-anchor="middle" class="label">俯视：与卷筒同轴</text>
-      ${label(386,49,'桨轮俯视图')}`+finish('绳索释放长度与转角成正比 · 高度按比例压缩');
+      `+finish('绳索释放长度与转角成正比 · 高度按比例压缩');
   }
   function jouleBalance() {
     return svg('能量核对：重物势能的减少量等于绝热水的内能增加量')+
@@ -201,7 +178,7 @@ const ExperimentStory = (() => {
       <g id="pump-hot">${line('M352 255H430V181')}${label(390,290,'向高温侧放热')}</g>
       ${label(28,458,'整轮：Qₕ = Q𝚌 + Wᵢₙ = 60 + 40 = 100 J')}`+finish('箭头逐项介绍整轮账目 · 不代表真实设备的分段时序');
   }
-  const arts={'rumford':rumford,'carnot':engine,'carnot-cycle':cycle,'carnot-balance':balance,'joule':joule,'joule-balance':jouleBalance,'clausius':conduction,'heat-pump':pump};
+  const arts={'carnot':engine,'carnot-cycle':cycle,'carnot-balance':balance,'joule':joule,'joule-balance':jouleBalance,'clausius':conduction,'heat-pump':pump};
   function render(c,t) {
     if(!c.phases)return false;
     const s=current(c,t),i=s.index;
@@ -210,26 +187,6 @@ const ExperimentStory = (() => {
     document.querySelectorAll('[data-phase]').forEach((b,j)=>{b.setAttribute('aria-current',j===i?'step':'false');b.classList.toggle('completed',j<i);});
 
     let read='';
-    if(c.id==='rumford'){
-      const easing=p=>p*p*(3-2*p);
-      const press=easing(clamp((t-6)/5)),turn=easing(clamp((t-12)/10)),angle=turn*8*Math.PI;
-      attr('fixed-borer','transform',`translate(${press*15} 0)`);
-      // Both circular sections are projected onto a plane perpendicular to the horizontal shaft.
-      // A screen-plane SVG rotation would incorrectly change the shaft direction.
-      const point=(cx,rx,theta)=>[cx+rx*Math.sin(theta),245-41*Math.cos(theta)];
-      const endpoints=[0,Math.PI/2].map(offset=>[point(452,20,angle+offset),point(452,20,angle+offset+Math.PI)]);
-      attr('drive-spokes','d',endpoints.map(([a,b])=>`M${a.join(' ')}L${b.join(' ')}`).join(''));
-      attr('drive-wheel','data-angle',angle);
-      const [wx,wy]=point(452,20,angle),[bx,by]=point(171,23,angle);
-      attr('wheel-tracer','cx',wx);attr('wheel-tracer','cy',wy);
-      attr('barrel-tracer','cx',bx);attr('barrel-tracer','cy',by);
-      attr('barrel-seam','d',`M${bx} ${by}H378`);
-      attr('barrel-mark','opacity',Math.sin(angle)>=0?1:.25);
-      attr('barrel-seam','stroke-dasharray',Math.sin(angle)>=0?'none':'4 5');
-      attr('friction-contact','opacity',i===2?.45:0);
-      attr('drive-arrow','opacity',i===2?1:.15);attr('warmth-bar','width',turn*267);
-      read=['镗头未压紧 · 无转动','建立接触 · 无转动',`机械功输入中 · 温度逐渐上升`,'动力停止 · 温度仍高于初始状态'][i];
-    }
     if(c.id==='carnot'){
       attr('engine-hot','opacity',i>=1?1:.12);attr('engine-work','opacity',i>=1?1:.12);attr('engine-cold','opacity',i>=2?1:.12);
       read=['工质完成循环后回到初态','功有输入也有输出，比较净值','整轮收支：Qₕ = Wₒᵤₜ + Q𝚌'][i];
@@ -256,8 +213,7 @@ const ExperimentStory = (() => {
         const progress=clamp((t-6)/12),drop=progress*settings.height*36,angle=progress*settings.height*2*Math.PI/.5;
         attr('drop-weight','transform',`translate(0 ${drop})`);attr('weight-rope','d',`M82 108V${180+drop}`);
         attr('drum-mark','d',`M${245+23*Math.sin(angle)} 105V144`);
-        attr('paddle-top','transform',`rotate(${angle*180/Math.PI} 434 133)`);
-        byId('paddle-blades').innerHTML=[0,Math.PI/2].map(a=>{const dx=Math.cos(angle+a)*69,dy=Math.sin(angle+a)*15;return `<path d="M${245-dx} ${321-dy}L${245+dx} ${321+dy}" stroke="#d0be93" stroke-width="8"/>`;}).join('');
+        [0,Math.PI/2].forEach((a,j)=>{const dx=Math.cos(angle+a)*69,dy=Math.sin(angle+a)*15;attr(`paddle-blade-${j}`,'d',`M${245-dx} ${321-dy}L${245+dx} ${321+dy}`);});
         attr('water-ripples','opacity',i===1?.5:0);
         const temperature=20+delta*progress;text('water-temp-label',`${temperature.toFixed(2)} °C`);text('joule-work',`${(energy*progress).toFixed(1)} J`);attr('thermometer','d',`M328 344V${321-(temperature-20)*45}`);
         read=`下落 ${(settings.height*progress).toFixed(2)} / ${settings.height.toFixed(1)} m · 输入 ${(energy*progress).toFixed(1)} J${i>=2?' · 下落已结束':''}`;

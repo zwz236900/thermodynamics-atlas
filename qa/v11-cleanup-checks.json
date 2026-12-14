@@ -1,0 +1,697 @@
+{
+  "checks": [
+    {
+      "name": "Exactly three retained laboratory tabs",
+      "pass": true
+    },
+    {
+      "name": "Friction demonstration removed from model registry",
+      "pass": true
+    },
+    {
+      "name": "Rumford historical biography retained",
+      "pass": true
+    },
+    {
+      "name": "Flywheel advances continuously without jumping after a stalled frame",
+      "pass": true,
+      "detail": {
+        "min": 0.00308923277602996,
+        "max": 0.026179938779914952
+      }
+    },
+    {
+      "name": "Top view and its caption removed",
+      "pass": true
+    },
+    {
+      "name": "Paddle blades reuse existing elements and stay on shaft axis",
+      "pass": true
+    },
+    {
+      "name": "Joule work and temperature preserved",
+      "pass": true,
+      "detail": {
+        "states": [
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          },
+          {
+            "stable": true,
+            "cx": 245,
+            "cy": 321
+          }
+        ],
+        "work": "196.2 J",
+        "temp": "20.47 °C"
+      }
+    },
+    {
+      "name": "No page overflow 320",
+      "pass": true
+    },
+    {
+      "name": "Three tabs visible 320",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 390",
+      "pass": true
+    },
+    {
+      "name": "Three tabs visible 390",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 600",
+      "pass": true
+    },
+    {
+      "name": "Three tabs visible 600",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 768",
+      "pass": true
+    },
+    {
+      "name": "Three tabs visible 768",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "Three tabs visible 1440",
+      "pass": true
+    },
+    {
+      "name": "Keyboard wraps across three tabs",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": []
+}
