@@ -71,27 +71,4 @@
   new IntersectionObserver(entries=>{inView=entries[0].isIntersecting;sync();},{threshold:.15}).observe(get('lab-panel'));
   document.addEventListener('visibilitychange',sync);
   new MutationObserver(sync).observe(get('reading-dialog'),{attributes:true,attributeFilter:['open']});
-
-  // One angle drives both flywheel faces, the crank pin, connecting rod and crosshead.
-  const hero=document.querySelector('.hero-art'),wheels=[...document.querySelectorAll('.depth-wheel-spin')];
-  let heroVisible=true,heroFrame=0,angle=0,heroLast=0;
-  const point=(x,y)=>[232+.86*x,256+y-Math.tan(Math.PI/20)*.86*x];
-  const set=(id,key,value)=>get(id).setAttribute(key,value);
-  function drawHero(){
-    const r=48,L=148,x=r*Math.cos(angle),y=r*Math.sin(angle),sx=x+Math.sqrt(L*L-y*y);
-    const a=point(x,y),b=point(sx,0),c=point(sx+116,0);
-    wheels.forEach(w=>w.setAttribute('transform',`rotate(${angle*180/Math.PI})`));
-    set('hero-crank-arm','d',`M232 256L${a.join(' ')}`);
-    set('hero-crank-arm-highlight','d',`M232 256L${a.join(' ')}`);
-    for(const id of ['hero-connecting-rod','hero-connecting-highlight'])set(id,'d',`M${a.join(' ')}L${b.join(' ')}`);
-    for(const id of ['hero-piston-rod','hero-piston-shine'])set(id,'d',`M${b.join(' ')}L${c.join(' ')}`);
-    set('hero-crosshead','transform',`translate(${b.join(' ')})`);
-    set('hero-piston','transform',`translate(${c.join(' ')}) matrix(.62 .31 0 1 0 0)`);
-    set('hero-linkage','data-angle',angle);
-    for(const id of ['hero-crank-pin','hero-pin-center']){set(id,'cx',a[0]);set(id,'cy',a[1]);}
-  }
-  function heroTick(now){if(heroLast)angle+=Math.min(Math.max(now-heroLast,0),50)*Math.PI/6000;heroLast=now;drawHero();heroFrame=requestAnimationFrame(heroTick);}
-  function syncHero(){cancelAnimationFrame(heroFrame);heroLast=0;drawHero();if(heroVisible&&!document.hidden)heroFrame=requestAnimationFrame(heroTick);}
-  new IntersectionObserver(e=>{heroVisible=e[0].isIntersecting;syncHero();}).observe(hero);
-  document.addEventListener('visibilitychange',syncHero);syncHero();
 })();
