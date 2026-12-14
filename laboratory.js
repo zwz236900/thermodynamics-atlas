@@ -3,7 +3,7 @@
   const model=ExperimentStory, stage=document.querySelector('#lab-stage');
   const get=id=>document.getElementById(id);
   const definitions={
-    engine:{id:'carnot-cycle',kicker:'01 / THE CARNOT CYCLE',title:'沿着曲线，走完一轮。',description:'两段等温，两段绝热。圆点与读数同步变化。',condition:'理想单原子气体 · γ = 5/3 · 可逆准静态过程',duration:16000},
+    engine:{id:'carnot-cycle',kicker:'01 / THE CARNOT CYCLE',title:'沿着曲线，走完一轮。',description:'定温吸热、绝热膨胀、定温放热、绝热压缩。圆点与读数同步变化。',condition:'理想单原子气体 · γ = 5/3 · 可逆准静态过程',duration:16000},
     joule:{id:'joule',kicker:'02 / THE PADDLE-WHEEL EXPERIMENT',title:'重物落下，水温上升。',description:'同一根竖轴，连接卷筒与水中的桨轮。',condition:'10 kg 重物 · 0.10 kg 水 · 初温 20°C\n绝热近似，忽略容器热容与传动损失。',duration:12000},
     equilibrium:{id:'clausius',kicker:'03 / THE DIRECTION OF HEAT',title:'温差缩小，熵在增加。',description:'接通导热路径，观察两个物体趋向同一温度。',condition:'各热容 100 J/K · 整体绝热\n动画时间经过压缩，末态接近平衡。',duration:12000},
     rumford:{id:'rumford',kicker:'04 / FRICTION AND HEAT',title:'接触，转动，持续生热。',description:'金属筒旋转，压紧的钝镗头保持不动。',condition:'1798 年实验原理示意 · 温度条仅表示定性变化。',duration:12000}

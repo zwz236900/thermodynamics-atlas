@@ -71,3 +71,9 @@
 线上地址：https://zwz236900.github.io/thermodynamics-atlas/
 
 推送 `main` 分支后，`.github/workflows/pages.yml` 自动发布网页。部署包只包含 HTML、CSS、JavaScript 与 `assets/`，不包含本地服务器和 QA 文件。GitHub 仓库的 Pages 发布来源设为 GitHub Actions。
+
+## 人物裁切与过程名称（v9）
+
+人物卡片与故事窗口完整展示原图，保留边缘留白；关系图头像与时间轴肖像改为顶部对齐；卡片缩放从顶部展开，档案编号移至下方，避免裁掉或遮住头部。卡诺循环阶段、图例与说明统一使用“定温吸热、绝热膨胀、定温放热、绝热压缩”，保留原有物理计算与自动播放。修改前检查点为 `v8-before-portrait-framing`。
+
+`qa/v9-review.cjs` 检查 320–1440 px 的人物图片加载、顶部对齐、悬停、故事窗口、页面溢出与四阶段名称；`qa/v9-mobile-check.mjs` 和 `qa/v9-motion-check.mjs` 复查移动布局与动画行为。

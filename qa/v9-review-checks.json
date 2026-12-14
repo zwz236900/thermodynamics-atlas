@@ -1,0 +1,626 @@
+{
+  "checks": [
+    {
+      "name": "No overflow 320",
+      "pass": true
+    },
+    {
+      "name": "All 12 portraits fully fitted and top aligned 320",
+      "pass": true,
+      "detail": [
+        {
+          "name": "萨迪·卡诺的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "詹姆斯·焦耳的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "鲁道夫·克劳修斯的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "本杰明·汤普森（伦福德）的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "埃米尔·克拉珀龙的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "威廉·汤姆逊（开尔文）的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "路德维希·玻尔兹曼的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "约西亚·威拉德·吉布斯的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "马克斯·普朗克的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "瓦尔特·能斯特的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "拉尔斯·昂萨格的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "伊利亚·普里高津的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        }
+      ]
+    },
+    {
+      "name": "Story portrait top aligned 320",
+      "pass": true
+    },
+    {
+      "name": "No overflow 390",
+      "pass": true
+    },
+    {
+      "name": "All 12 portraits fully fitted and top aligned 390",
+      "pass": true,
+      "detail": [
+        {
+          "name": "萨迪·卡诺的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "詹姆斯·焦耳的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "鲁道夫·克劳修斯的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "本杰明·汤普森（伦福德）的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "埃米尔·克拉珀龙的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "威廉·汤姆逊（开尔文）的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "路德维希·玻尔兹曼的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "约西亚·威拉德·吉布斯的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "马克斯·普朗克的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "瓦尔特·能斯特的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "拉尔斯·昂萨格的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "伊利亚·普里高津的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        }
+      ]
+    },
+    {
+      "name": "Story portrait top aligned 390",
+      "pass": true
+    },
+    {
+      "name": "No overflow 600",
+      "pass": true
+    },
+    {
+      "name": "All 12 portraits fully fitted and top aligned 600",
+      "pass": true,
+      "detail": [
+        {
+          "name": "萨迪·卡诺的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "詹姆斯·焦耳的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "鲁道夫·克劳修斯的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "本杰明·汤普森（伦福德）的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "埃米尔·克拉珀龙的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "威廉·汤姆逊（开尔文）的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "路德维希·玻尔兹曼的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "约西亚·威拉德·吉布斯的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "马克斯·普朗克的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "瓦尔特·能斯特的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "拉尔斯·昂萨格的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        },
+        {
+          "name": "伊利亚·普里高津的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "57.5px 0px"
+        }
+      ]
+    },
+    {
+      "name": "Story portrait top aligned 600",
+      "pass": true
+    },
+    {
+      "name": "No overflow 768",
+      "pass": true
+    },
+    {
+      "name": "All 12 portraits fully fitted and top aligned 768",
+      "pass": true,
+      "detail": [
+        {
+          "name": "萨迪·卡诺的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "158.25px 0px"
+        },
+        {
+          "name": "詹姆斯·焦耳的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "158.25px 0px"
+        },
+        {
+          "name": "鲁道夫·克劳修斯的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "158.25px 0px"
+        },
+        {
+          "name": "本杰明·汤普森（伦福德）的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "158.25px 0px"
+        },
+        {
+          "name": "埃米尔·克拉珀龙的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "158.25px 0px"
+        },
+        {
+          "name": "威廉·汤姆逊（开尔文）的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "158.25px 0px"
+        },
+        {
+          "name": "路德维希·玻尔兹曼的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "158.25px 0px"
+        },
+        {
+          "name": "约西亚·威拉德·吉布斯的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "158.25px 0px"
+        },
+        {
+          "name": "马克斯·普朗克的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "158.25px 0px"
+        },
+        {
+          "name": "瓦尔特·能斯特的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "158.25px 0px"
+        },
+        {
+          "name": "拉尔斯·昂萨格的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "158.25px 0px"
+        },
+        {
+          "name": "伊利亚·普里高津的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "158.25px 0px"
+        }
+      ]
+    },
+    {
+      "name": "Story portrait top aligned 768",
+      "pass": true
+    },
+    {
+      "name": "No overflow 1024",
+      "pass": true
+    },
+    {
+      "name": "All 12 portraits fully fitted and top aligned 1024",
+      "pass": true,
+      "detail": [
+        {
+          "name": "萨迪·卡诺的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "135.828px 0px"
+        },
+        {
+          "name": "詹姆斯·焦耳的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "135.836px 0px"
+        },
+        {
+          "name": "鲁道夫·克劳修斯的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "135.828px 0px"
+        },
+        {
+          "name": "本杰明·汤普森（伦福德）的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "135.828px 0px"
+        },
+        {
+          "name": "埃米尔·克拉珀龙的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "135.836px 0px"
+        },
+        {
+          "name": "威廉·汤姆逊（开尔文）的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "135.828px 0px"
+        },
+        {
+          "name": "路德维希·玻尔兹曼的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "135.828px 0px"
+        },
+        {
+          "name": "约西亚·威拉德·吉布斯的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "135.836px 0px"
+        },
+        {
+          "name": "马克斯·普朗克的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "135.828px 0px"
+        },
+        {
+          "name": "瓦尔特·能斯特的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "135.828px 0px"
+        },
+        {
+          "name": "拉尔斯·昂萨格的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "135.836px 0px"
+        },
+        {
+          "name": "伊利亚·普里高津的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "135.828px 0px"
+        }
+      ]
+    },
+    {
+      "name": "Story portrait top aligned 1024",
+      "pass": true
+    },
+    {
+      "name": "No overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "All 12 portraits fully fitted and top aligned 1440",
+      "pass": true,
+      "detail": [
+        {
+          "name": "萨迪·卡诺的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "179.664px 0px"
+        },
+        {
+          "name": "詹姆斯·焦耳的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "179.664px 0px"
+        },
+        {
+          "name": "鲁道夫·克劳修斯的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "179.672px 0px"
+        },
+        {
+          "name": "本杰明·汤普森（伦福德）的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "179.664px 0px"
+        },
+        {
+          "name": "埃米尔·克拉珀龙的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "179.664px 0px"
+        },
+        {
+          "name": "威廉·汤姆逊（开尔文）的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "179.672px 0px"
+        },
+        {
+          "name": "路德维希·玻尔兹曼的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "179.664px 0px"
+        },
+        {
+          "name": "约西亚·威拉德·吉布斯的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "179.664px 0px"
+        },
+        {
+          "name": "马克斯·普朗克的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "179.672px 0px"
+        },
+        {
+          "name": "瓦尔特·能斯特的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "179.664px 0px"
+        },
+        {
+          "name": "拉尔斯·昂萨格的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "179.664px 0px"
+        },
+        {
+          "name": "伊利亚·普里高津的历史肖像",
+          "loaded": true,
+          "position": "50% 0%",
+          "fit": "contain",
+          "origin": "179.672px 0px"
+        }
+      ]
+    },
+    {
+      "name": "Hover zoom anchored to top",
+      "pass": true
+    },
+    {
+      "name": "Story portrait top aligned 1440",
+      "pass": true
+    },
+    {
+      "name": "Map and reading-link portraits top aligned",
+      "pass": true
+    },
+    {
+      "name": "Legend uses requested names",
+      "pass": true
+    },
+    {
+      "name": "Stage 1 uses 定温吸热",
+      "pass": true
+    },
+    {
+      "name": "Stage 2 uses 绝热膨胀",
+      "pass": true
+    },
+    {
+      "name": "Stage 3 uses 定温放热",
+      "pass": true
+    },
+    {
+      "name": "Stage 4 uses 绝热压缩",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": []
+}

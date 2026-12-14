@@ -22,9 +22,9 @@ const ExperimentStory = (() => {
       phase('还要向冷源排热',8,'一个循环的内能变化为零，因此吸热量等于净输出功与排热量之和。下一页沿 p–V 图，逐步看一轮循环。')
     ],
     'carnot-cycle': [
-      phase('① 等温膨胀',8,'气体与高温热源接触，缓慢膨胀并对外做功；吸热补偿做功，温度保持 600 K。'),
+      phase('① 定温吸热',8,'气体与高温热源接触，缓慢膨胀并对外做功；吸热补偿做功，温度保持 600 K。'),
       phase('② 绝热膨胀',8,'移走热源并隔热。气体继续对外做功，内能减少，温度从 600 K 降到 400 K。'),
-      phase('③ 等温压缩',8,'接触低温热源，外界缓慢压缩气体并对它做功；气体向冷源排热，温度保持 400 K。'),
+      phase('③ 定温放热',8,'接触低温热源，外界缓慢压缩气体并对它做功；气体向冷源排热，温度保持 400 K。'),
       phase('④ 绝热压缩',8,'再次隔热。外界压缩使内能增加，温度升回 600 K，气体的体积、压强和温度回到起点。')
     ],
     'carnot-balance': [
@@ -120,8 +120,8 @@ const ExperimentStory = (() => {
   }
   function cycle() {
     const colors=['#e3b278','#c6bded','#e3b278','#c6bded'];
-    const names=['A → B  等温膨胀','B → C  绝热膨胀','C → D  等温压缩','D → A  绝热压缩'];
-    const chart=`<svg id="cycle-chart" class="cycle-chart" viewBox="0 0 540 385" role="img" aria-label="卡诺循环 p–V 图，线性坐标；等温实线、绝热虚线，按 A B C D A 顺时针运行"><defs><marker id="pv-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M1 1L8 5L1 9Z" fill="context-stroke"/></marker></defs>
+    const names=['A → B  定温吸热','B → C  绝热膨胀','C → D  定温放热','D → A  绝热压缩'];
+    const chart=`<svg id="cycle-chart" class="cycle-chart" viewBox="0 0 540 385" role="img" aria-label="卡诺循环 p–V 图，线性坐标；定温吸放热用实线、绝热过程用虚线，按 A B C D A 顺时针运行"><defs><marker id="pv-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M1 1L8 5L1 9Z" fill="context-stroke"/></marker></defs>
       ${label(34,23,'完整循环 / p–V 图')}${label(316,23,'线性坐标 · 相对单位')}
       ${[.25,.5,.75,1].map(p=>`<path d="M64 ${346-p*284}H506" class="pv-grid"/>${label(26,350-p*284,p.toFixed(2),'pv-tick')}`).join('')}
       ${[1,2,3,4,5,6].map(j=>{const v=maxVolume()*j/6;return label(57+v*442/maxVolume(),365,v.toFixed(1),'pv-tick');}).join('')}
@@ -238,7 +238,7 @@ const ExperimentStory = (() => {
       const v=cycleState(i,s.progress);
       const [x,gy]=graphPoint(v);attr('pv-point','cx',x);attr('pv-point','cy',gy);
       for(let j=0;j<4;j++){attr(`pv-${j}`,'opacity',j===i?1:.9);attr(`pv-${j}`,'stroke-width',j===i?4.5:3);byId(`pv-legend-${j}`).classList.toggle('active',j===i);}
-      text('cycle-formula',i%2?'绝热：pVᵞ = 常量 · Q = 0':'等温：pV = 常量 · T 保持不变');
+      text('cycle-formula',i%2?'绝热：pVᵞ = 常量 · Q = 0':'定温：pV = 常量 · T 保持不变');
       text('cycle-temperature',`T = ${v.T.toFixed(0)} K`);text('cycle-volume',`V = ${v.V.toFixed(2)}`);
       text('cycle-exchange',['吸热 · 对外做功','Q = 0 · 对外做功','排热 · 外界输入功','Q = 0 · 外界输入功'][i]);
       read=`${['A → B','B → C','C → D','D → A'][i]}　${i%2?'隔热边界':'与恒温热源接触'}${t>=c.duration?' · 已回到 A 点':''}`;
