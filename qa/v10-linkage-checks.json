@@ -1,0 +1,98 @@
+{
+  "checks": [
+    {
+      "name": "Full revolution observed",
+      "pass": true
+    },
+    {
+      "name": "Crank arm connects main shaft to crank pin every frame",
+      "pass": true
+    },
+    {
+      "name": "Rigid crank and connecting rod",
+      "pass": true
+    },
+    {
+      "name": "Crosshead and piston remain on cylinder axis",
+      "pass": true
+    },
+    {
+      "name": "Piston rod connects crosshead to visible piston every frame",
+      "pass": true
+    },
+    {
+      "name": "Piston stays inside cylinder for complete stroke",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 320",
+      "pass": true
+    },
+    {
+      "name": "Four Carnot processes solid 320",
+      "pass": true
+    },
+    {
+      "name": "All chart paths solid 320",
+      "pass": true
+    },
+    {
+      "name": "All legend samples solid 320",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 390",
+      "pass": true
+    },
+    {
+      "name": "Four Carnot processes solid 390",
+      "pass": true
+    },
+    {
+      "name": "All chart paths solid 390",
+      "pass": true
+    },
+    {
+      "name": "All legend samples solid 390",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 768",
+      "pass": true
+    },
+    {
+      "name": "Four Carnot processes solid 768",
+      "pass": true
+    },
+    {
+      "name": "All chart paths solid 768",
+      "pass": true
+    },
+    {
+      "name": "All legend samples solid 768",
+      "pass": true
+    },
+    {
+      "name": "No page overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "Four Carnot processes solid 1440",
+      "pass": true
+    },
+    {
+      "name": "All chart paths solid 1440",
+      "pass": true
+    },
+    {
+      "name": "All legend samples solid 1440",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": []
+}

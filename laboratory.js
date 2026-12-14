@@ -80,11 +80,15 @@
   const set=(id,key,value)=>get(id).setAttribute(key,value);
   function drawHero(){
     const r=48,L=148,x=r*Math.cos(angle),y=r*Math.sin(angle),sx=x+Math.sqrt(L*L-y*y);
-    const a=point(x,y),b=point(sx,0),c=point(212,0);
+    const a=point(x,y),b=point(sx,0),c=point(sx+116,0);
     wheels.forEach(w=>w.setAttribute('transform',`rotate(${angle*180/Math.PI})`));
+    set('hero-crank-arm','d',`M232 256L${a.join(' ')}`);
+    set('hero-crank-arm-highlight','d',`M232 256L${a.join(' ')}`);
     for(const id of ['hero-connecting-rod','hero-connecting-highlight'])set(id,'d',`M${a.join(' ')}L${b.join(' ')}`);
     for(const id of ['hero-piston-rod','hero-piston-shine'])set(id,'d',`M${b.join(' ')}L${c.join(' ')}`);
     set('hero-crosshead','transform',`translate(${b.join(' ')})`);
+    set('hero-piston','transform',`translate(${c.join(' ')}) matrix(.62 .31 0 1 0 0)`);
+    set('hero-linkage','data-angle',angle);
     for(const id of ['hero-crank-pin','hero-pin-center']){set(id,'cx',a[0]);set(id,'cy',a[1]);}
   }
   function heroTick(now){if(heroLast)angle+=(now-heroLast)*Math.PI/6000;heroLast=now;drawHero();heroFrame=requestAnimationFrame(heroTick);}

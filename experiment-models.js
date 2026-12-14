@@ -121,7 +121,7 @@ const ExperimentStory = (() => {
   function cycle() {
     const colors=['#e3b278','#c6bded','#e3b278','#c6bded'];
     const names=['A → B  定温吸热','B → C  绝热膨胀','C → D  定温放热','D → A  绝热压缩'];
-    const chart=`<svg id="cycle-chart" class="cycle-chart" viewBox="0 0 540 385" role="img" aria-label="卡诺循环 p–V 图，线性坐标；定温吸放热用实线、绝热过程用虚线，按 A B C D A 顺时针运行"><defs><marker id="pv-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M1 1L8 5L1 9Z" fill="context-stroke"/></marker></defs>
+    const chart=`<svg id="cycle-chart" class="cycle-chart" viewBox="0 0 540 385" role="img" aria-label="卡诺循环 p–V 图，线性坐标；四段过程均为实线，颜色区分定温与绝热，按 A B C D A 顺时针运行"><defs><marker id="pv-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M1 1L8 5L1 9Z" fill="context-stroke"/></marker></defs>
       ${label(34,23,'完整循环 / p–V 图')}${label(316,23,'线性坐标 · 相对单位')}
       ${[.25,.5,.75,1].map(p=>`<path d="M64 ${346-p*284}H506" class="pv-grid"/>${label(26,350-p*284,p.toFixed(2),'pv-tick')}`).join('')}
       ${[1,2,3,4,5,6].map(j=>{const v=maxVolume()*j/6;return label(57+v*442/maxVolume(),365,v.toFixed(1),'pv-tick');}).join('')}
@@ -130,7 +130,7 @@ const ExperimentStory = (() => {
       <path id="pv-isotherm-cold" d="${isotherm(cycleModel.cold)}" fill="none" stroke="#e3b278" stroke-opacity=".55" stroke-width="1.2"/>
       ${label(420,346-284/(maxVolume()*(420-64)/442)-12,cycleModel.hot+' K','pv-temperature-label')}${label(420,346-284*(cycleModel.cold/cycleModel.hot)/(maxVolume()*(420-64)/442)+25,cycleModel.cold+' K','pv-temperature-label')}
       <path d="${[0,1,2,3].map((j)=>curve(j).replace(/^M/,j?'L':'M')).join('')}Z" fill="#c6bc781c" stroke="none"/>
-      ${[0,1,2,3].map(j=>`<path id="pv-${j}" data-family="${j%2?'adiabatic':'isothermal'}" d="${curve(j)}" fill="none" stroke="${colors[j]}" ${j%2?'stroke-dasharray="8 5"':''} stroke-width="3" stroke-linejoin="round"/>`).join('')}
+      ${[0,1,2,3].map(j=>`<path id="pv-${j}" data-family="${j%2?'adiabatic':'isothermal'}" d="${curve(j)}" fill="none" stroke="${colors[j]}" stroke-width="3" stroke-linejoin="round"/>`).join('')}
       ${[0,1,2,3].map(j=>{
         const points=Array.from({length:9},(_,n)=>graphPoint(cycleState(j,.43+.12*n/8)));
         return `<path id="pv-direction-${j}" d="${points.map((a,n)=>`${n?'L':'M'}${a.join(' ')}`).join(' ')}" fill="none" stroke="${colors[j]}" stroke-width="2" marker-end="url(#pv-arrow)"/>`;
@@ -138,7 +138,7 @@ const ExperimentStory = (() => {
       ${[0,1,2,3].map(j=>{const[x,y]=graphPoint(cycleState(j,.12)),offsets=[[8,-10],[8,-10],[8,22],[-23,17]];return `<circle cx="${x}" cy="${y}" r="3.5" fill="${colors[j]}"/>${label(x+offsets[j][0],y+offsets[j][1],['A','B','C','D'][j],'pv-state-label')}`;}).join('')}
       <circle id="pv-point" r="5" fill="#fff0cc" stroke="#14241f" stroke-width="2"/>
       </svg>`;
-    const legend=`<div class="pv-legend">${names.map((name,j)=>`<div id="pv-legend-${j}"><span style="border-color:${colors[j]};border-top-style:${j%2?'dashed':'solid'}" aria-hidden="true"></span>${name}</div>`).join('')}</div>`;
+    const legend=`<div class="pv-legend">${names.map((name,j)=>`<div id="pv-legend-${j}"><span style="border-color:${colors[j]};border-top-style:solid" aria-hidden="true"></span>${name}</div>`).join('')}</div>`;
     return `<div class="cycle-visual">${chart}${legend}<div class="cycle-state"><span id="cycle-temperature">T = 600 K</span><span id="cycle-volume">V = 1.00</span><span id="cycle-exchange">吸热 · 对外做功</span></div><p class="cycle-formula" id="cycle-formula"></p></div>`;
   }
   function balance() {

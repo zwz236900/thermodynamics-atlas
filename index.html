@@ -7,16 +7,16 @@
   <meta name="description" content="沿着 12 位人物的故事探索热力学：历史肖像、思想关系图、时间线、交互实验，以及发电、热泵、储能等六种现代应用。">
   <title>热的来路 · 热力学思想探索馆</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=9">
-  <link rel="stylesheet" href="depth.css?v=9">
-  <link rel="stylesheet" href="glass.css?v=9">
-  <link rel="stylesheet" href="connections.css?v=9">
-  <script src="experiment-models.js?v=9" defer></script>
+  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="depth.css?v=10">
+  <link rel="stylesheet" href="glass.css?v=10">
+  <link rel="stylesheet" href="connections.css?v=10">
+  <script src="experiment-models.js?v=10" defer></script>
   <script src="people.js" defer></script>
-  <script src="application-diagrams.js?v=9" defer></script>
-  <script src="connections.js?v=9" defer></script>
-  <script src="app.js?v=9" defer></script>
-  <script src="laboratory.js?v=9" defer></script>
+  <script src="application-diagrams.js?v=10" defer></script>
+  <script src="connections.js?v=10" defer></script>
+  <script src="app.js?v=10" defer></script>
+  <script src="laboratory.js?v=10" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -49,26 +49,33 @@
             <g class="engine-base"><path d="M80 365L402 305L567 376L241 442Z" fill="url(#baseTop)" stroke="#7c8b69"/><path d="M80 365L241 442V460L80 383Z" fill="#586e4d"/><path d="M241 442L567 376V394L241 460Z" fill="#36503b"/><path d="M83 365L242 440L563 376" fill="none" stroke="#edf0d5" stroke-width="1.5"/><path d="M135 374L379 328L506 382L261 428Z" fill="#7c906b" fill-opacity=".35" stroke="#c4ccab"/>
               <g fill="url(#brass)" stroke="#8d906c" stroke-width=".6"><ellipse cx="113" cy="367" rx="5" ry="2.8"/><ellipse cx="246" cy="433" rx="5" ry="2.8"/><ellipse cx="530" cy="379" rx="5" ry="2.8"/><ellipse cx="403" cy="320" rx="5" ry="2.8"/></g>
             </g>
-            <path d="M353 256L335 345L370 361L389 353L377 252Z" fill="#526d51" stroke="#35563c"/><path d="M353 256L335 345L352 351L369 258Z" fill="#819473"/><path d="M327 345L350 335L391 354L368 365Z" fill="#9cab89" stroke="#526d51"/>
-            <path d="M213 263L185 374L222 393L247 385L238 258Z" fill="#35533c" stroke="#274c36"/><path d="M213 263L185 374L205 381L229 261Z" fill="#748b65"/><path d="M176 374L205 363L251 385L222 399Z" fill="#9cab89" stroke="#526d51"/>
-            <path d="M435 224L429 348L463 362L478 354L470 212Z" fill="#536c4c"/><path d="M428 348L449 342L484 355L464 365Z" fill="#a0ad89" stroke="#617855"/>
-            <g transform="translate(0 -65)">
-            <path d="M414 263.67L514 247.83L514 304.83L414 320.67Z" fill="url(#metalCylinder)" stroke="#526f4d" stroke-width="1.5"/>
-            <ellipse cx="514" cy="276.33" rx="17" ry="28.5" fill="url(#metalCylinder)" stroke="#526f4d" stroke-width="1.5"/>
-            <ellipse cx="414" cy="292.17" rx="17" ry="28.5" fill="#78906b" stroke="#3f6344" stroke-width="2"/>
-            <ellipse cx="414" cy="292.17" rx="11" ry="20" fill="#b4c0a1" stroke="#426044"/>
-            <path d="M429 261.3L429 318.3M497 250.52L497 307.52" stroke="#446346" stroke-width="5"/>
-            <path d="M432 260.82L432 317.82M500 250.05L500 307.05" stroke="#d3dcc0" stroke-width="1.2"/>
+            <!-- One oblique projection: cylinder axis (.86,-.1362), shaft depth (.62,.31), vertical (0,1). -->
+            <g id="hero-bearings">
+              <path d="M251 266L241 373L262 383L277 375L267 267Z" fill="#526d51" stroke="#35563c"/><path d="M241 373L257 366L283 378L265 387Z" fill="#a0ad89" stroke="#617855"/>
+              <path d="M218 264L198 374L219 385L238 377L236 266Z" fill="#35533c" stroke="#274c36"/><path d="M218 264L198 374L210 380L228 268Z" fill="#748b65"/><path d="M191 376L210 366L243 381L222 392Z" fill="#9cab89" stroke="#526d51"/>
+              <path d="M435 224L429 348L463 362L478 354L470 212Z" fill="#536c4c"/><path d="M428 348L449 342L484 355L464 365Z" fill="#a0ad89" stroke="#617855"/>
             </g>
-            <path d="M239 254L352 234" stroke="#49613e" stroke-width="16"/><path d="M239 249L352 229" stroke="#a6b18b" stroke-width="4"/>
-            <g transform="translate(251 244) skewY(-9) scale(.86 1)"><circle r="114" fill="none" stroke="#244631" stroke-width="20"/><circle r="113" fill="none" stroke="#9caa88" stroke-width="1"/><g class="depth-wheel-spin"><use href="#wheelSpokes" stroke="#304f38" stroke-width="15"/></g></g>
-            <g transform="translate(232 256) skewY(-9) scale(.86 1)"><circle r="114" fill="none" stroke="url(#metalRim)" stroke-width="19"/><circle r="121.5" fill="none" stroke="#b7c3a0" stroke-width="1.5"/><circle r="105" fill="none" stroke="#8c9e78" stroke-width="2"/><g class="depth-wheel-spin"><use href="#wheelSpokes" stroke="#54714c" stroke-width="12"/><use href="#wheelSpokes" stroke="#a1b28b" stroke-width="2" transform="translate(-2 -2)"/></g><circle r="23" fill="url(#brass)" stroke="#506548" stroke-width="2"/><circle r="11" fill="#476442" stroke="#ebd4a4"/><circle cx="-2" cy="-2" r="4" fill="#adc09b"/></g>
-            <g id="hero-linkage" stroke-linejoin="round">
-              <path d="M310 231.15L415 214.51M310 256.15L415 239.51" fill="none" stroke="#718368" stroke-width="3"/>
-              <path id="hero-piston-rod" d="M364 289L448 273" stroke="#37533d" stroke-width="9"/><path id="hero-piston-shine" d="M364 286L448 270" stroke="#e6e4c8" stroke-width="3"/>
-              <path id="hero-connecting-rod" d="M276 248L364 289" stroke="#294d37" stroke-width="12"/><path id="hero-connecting-highlight" d="M276 246L364 287" stroke="#c6c8a6" stroke-width="5"/>
-              <g id="hero-crosshead"><path d="M-9-10L9-13L10 9L-8 12Z" fill="url(#brass)" stroke="#516448"/><circle r="4" fill="#2b4c37"/></g>
-              <circle id="hero-crank-pin" cx="276" cy="248" r="9" fill="url(#brass)" stroke="#3a563b" stroke-width="2"/><circle id="hero-pin-center" cx="276" cy="248" r="3" fill="#36563c"/>
+            <path id="hero-main-shaft" d="M224 252L272 276" stroke="#49613e" stroke-width="16"/><path d="M224 248L272 272" stroke="#a6b18b" stroke-width="4"/>
+            <g transform="translate(251.84 265.92) skewY(-9) scale(.86 1)"><circle r="114" fill="none" stroke="#244631" stroke-width="20"/><circle r="113" fill="none" stroke="#9caa88" stroke-width="1"/><g class="depth-wheel-spin"><use href="#wheelSpokes" stroke="#304f38" stroke-width="15"/></g></g>
+            <g transform="translate(232 256) skewY(-9) scale(.86 1)"><circle r="114" fill="none" stroke="url(#metalRim)" stroke-width="19"/><circle r="121.5" fill="none" stroke="#b7c3a0" stroke-width="1.5"/><circle r="105" fill="none" stroke="#8c9e78" stroke-width="2"/><g class="depth-wheel-spin"><use href="#wheelSpokes" stroke="#54714c" stroke-width="12"/><use href="#wheelSpokes" stroke="#a1b28b" stroke-width="2" transform="translate(-2 -2)"/></g></g>
+            <g id="hero-cylinder">
+              <ellipse transform="matrix(.62 .31 0 1 514.08 211.32)" rx="26" ry="26" fill="url(#metalCylinder)" stroke="#526f4d" stroke-width="1.5"/>
+              <path d="M414.32 201.12L514.08 185.32V237.32L414.32 253.12Z" fill="url(#metalCylinder)" fill-opacity=".58" stroke="#526f4d" stroke-width="1.5"/>
+              <path d="M432 212.3L498 201.85V226.85L432 237.3Z" fill="#f5f3dc" fill-opacity=".32" stroke="#8b9c7c" stroke-width=".7"/>
+              <g id="hero-piston" transform="translate(475.44 217.44) matrix(.62 .31 0 1 0 0)"><ellipse rx="4" ry="22" fill="#a5b899" stroke="#3c6148" stroke-width="2"/><path d="M0-20V20" stroke="#e9e8c8" stroke-width="2"/></g>
+              <ellipse transform="matrix(.62 .31 0 1 414.32 227.12)" rx="26" ry="26" fill="url(#metalCylinder)" stroke="#3f6344" stroke-width="2"/>
+              <ellipse transform="matrix(.62 .31 0 1 414.32 227.12)" rx="9" ry="9" fill="#385c42" stroke="#bdcbaa" stroke-width="3"/>
+              <path d="M429 198.8V250.8M500 187.55V239.55" stroke="#446346" stroke-width="4"/>
+            </g>
+            <g id="hero-linkage" stroke-linejoin="round" stroke-linecap="round" data-angle="0">
+              <path d="M312 231.65L414 215.5M312 255.65L414 239.5" fill="none" stroke="#718368" stroke-width="3"/>
+              <path id="hero-piston-rod" d="M400.56 229.3L500.32 213.5" stroke="#37533d" stroke-width="8"/><path id="hero-piston-shine" d="M400.56 229.3L500.32 213.5" stroke="#e6e4c8" stroke-width="2.5"/>
+              <path id="hero-crank-arm" d="M232 256L273.28 249.46" stroke="#486348" stroke-width="23"/>
+              <path id="hero-crank-arm-highlight" d="M232 256L273.28 249.46" stroke="url(#brass)" stroke-width="15"/>
+              <circle cx="232" cy="256" r="17" fill="url(#brass)" stroke="#506548" stroke-width="2"/><circle cx="232" cy="256" r="7" fill="#476442" stroke="#ebd4a4"/>
+              <path id="hero-connecting-rod" d="M273.28 249.46L400.56 229.3" stroke="#294d37" stroke-width="12"/><path id="hero-connecting-highlight" d="M273.28 249.46L400.56 229.3" stroke="#c6c8a6" stroke-width="5"/>
+              <g id="hero-crosshead" transform="translate(400.56 229.3)"><path d="M-9-10L9-13L10 9L-8 12Z" fill="url(#brass)" stroke="#516448"/><circle r="4" fill="#2b4c37"/></g>
+              <circle id="hero-crank-pin" cx="273.28" cy="249.46" r="9" fill="url(#brass)" stroke="#3a563b" stroke-width="2"/><circle id="hero-pin-center" cx="273.28" cy="249.46" r="3" fill="#36563c"/>
             </g>
             <g fill="none" stroke-linecap="round"><path d="M483 188V166L463 156V148" stroke="#9e643d" stroke-width="10"/><path d="M480 186V167L460 157V149" stroke="#dfb280" stroke-width="3"/><path d="M519 222L545 235V337" stroke="#62876e" stroke-width="8"/><path d="M517 221L542 236V336" stroke="#a6c5aa" stroke-width="2"/></g>
             <g><path d="M425 102L478 92L501 103L448 114Z" fill="#eed4a5" stroke="#c79c66"/><path d="M425 102L448 114V150L425 138Z" fill="#ad7b4a"/><path d="M448 114L501 103V139L448 150Z" fill="#cfaa73"/><path d="M460 133L467 123L474 131L481 121L488 129" fill="none" stroke="#795630" stroke-width="1.5"/></g>
@@ -78,7 +85,7 @@
             <text x="49" y="128" class="svg-small">01 / 飞轮</text><text x="482" y="298" class="svg-small">02 / 活塞与气缸</text><text x="427" y="80" class="svg-hot">高温热源 Qₕ</text><text x="520" y="424" class="svg-cold">低温热源 Q꜀</text>
             <path d="M279 414L365 397L365 414L279 432Z" fill="url(#brass)" stroke="#9f8c59"/><text x="291" y="426" font-size="7" fill="#4c5138" font-family="Consolas,monospace" transform="rotate(-11 291 426)">CONCEPT / HEAT ENGINE</text>
           </svg>
-          <div class="hero-art-caption"><span>Q<sub>h</sub> = W + Q<sub>c</sub></span><span>循环收支示意 · 非完整配气机构</span></div>
+          <div class="hero-art-caption"><span>Q<sub>h</sub> = W + Q<sub>c</sub></span><span>循环收支示意 · 曲柄连杆 · 气缸局部透视</span></div>
           <div class="exhibit-corner corner-tl" aria-hidden="true"></div><div class="exhibit-corner corner-br" aria-hidden="true"></div>
         </div>
         <div class="exhibit-ticket"><span class="tiny-dot"></span><span>一台机器的背后<br><strong>是一整个理论的诞生</strong></span><span class="ticket-number">01</span></div>
