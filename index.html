@@ -11,11 +11,12 @@
   <link rel="stylesheet" href="depth.css?v=11">
   <link rel="stylesheet" href="glass.css?v=11">
   <link rel="stylesheet" href="connections.css?v=11">
+  <link rel="stylesheet" href="exhibits.css?v=13">
   <script src="experiment-models.js?v=11" defer></script>
   <script src="people.js" defer></script>
-  <script src="application-diagrams.js?v=11" defer></script>
-  <script src="connections.js?v=11" defer></script>
-  <script src="app.js?v=11" defer></script>
+  <script src="application-diagrams.js?v=13" defer></script>
+  <script src="connections.js?v=13" defer></script>
+  <script src="app.js?v=13" defer></script>
   <script src="laboratory.js?v=12" defer></script>
   <script src="hero-engine.js?v=12" defer></script>
 </head>
@@ -165,10 +166,10 @@
 
     <section class="timeline-section section-space" id="timeline"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">01 <span class="eyebrow-divider">/</span> A HISTORY OF IDEAS</div><h2>定律之前，先有问题。</h2></div><p>科学并非沿着编号向前。<br>每一个答案，都从一次对旧解释的怀疑开始。</p></div>
       <div class="history-carousel" id="history-carousel" role="region" aria-roledescription="轮播" aria-label="热力学思想史">
-        <div class="timeline-toolbar"><span class="small-label">十个时刻，一条思想的来路</span><div class="timeline-arrows"><button id="carousel-play" class="carousel-play" aria-label="暂停自动轮播" aria-pressed="true"><span class="carousel-play-icon" aria-hidden="true">▷</span><span id="carousel-play-label">暂停漫游</span></button><button id="event-prev" class="circle-button" aria-label="上一个历史时刻">←</button><button id="event-next" class="circle-button" aria-label="下一个历史时刻">→</button></div></div>
+        <div class="timeline-toolbar"><span class="small-label">十一份档案，1798 — 1977</span><div class="timeline-arrows"><button id="carousel-play" class="carousel-play" aria-label="暂停自动轮播" aria-pressed="true"><span class="carousel-play-icon" aria-hidden="true">▷</span><span id="carousel-play-label">暂停漫游</span></button><button id="event-prev" class="circle-button" aria-label="上一个历史时刻">←</button><button id="event-next" class="circle-button" aria-label="下一个历史时刻">→</button></div></div>
         <div class="timeline-track" id="timeline-track" role="group" aria-label="历史事件选择"></div>
         <div class="carousel-stage" id="carousel-stage"><div class="carousel-platform" aria-hidden="true"></div><div class="carousel-deck" id="carousel-deck" aria-live="polite"></div></div>
-        <div class="timeline-bottom"><span class="carousel-hint"><span class="tiny-dot"></span><span id="carousel-status">左右翻阅，让思想接着向前</span></span><div class="carousel-dots" id="carousel-dots" role="group" aria-label="跳转历史展卡"></div><span id="event-count" aria-live="polite" aria-atomic="true">第 1 个时刻，共 10 个</span></div>
+        <div class="timeline-bottom"><span class="carousel-hint"><span class="tiny-dot"></span><span id="carousel-status">左右翻阅，让思想接着向前</span></span><div class="carousel-dots" id="carousel-dots" role="group" aria-label="跳转历史档案"></div><span id="event-count" aria-live="polite" aria-atomic="true">第 1 个时刻，共 11 个</span></div>
       </div>
     </div></section>
 
@@ -197,7 +198,7 @@
     <section class="people-section section-space" id="people"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">04 <span class="eyebrow-divider">/</span> THE PEOPLE BEHIND THE IDEAS</div><h2>一个问题，几代人的接力。</h2></div><p>从热机到分子，从平衡到非平衡。<br>12 位人物，读懂热力学如何走进现代。</p></div><div class="people-toolbar"><div class="people-filters" id="people-filters" role="group" aria-label="按研究方向筛选人物"></div><p id="people-count" role="status" aria-live="polite" aria-atomic="true">全部人物 · 12 位人物</p></div><div class="people-grid" id="people-grid"></div><div class="idea-chain"><span>一条思想的传播链</span><div><button data-person="carnot">卡诺</button><i>→</i><button data-person="clapeyron">克拉珀龙</button><i>→</i><button data-person="kelvin">开尔文</button><i>→</i><button data-person="clausius">克劳修斯</button></div><p>焦耳的实验，为这场理论重建提供了另一条证据线索。</p></div></div></section>
 
     <section class="connections-section section-space" id="connections"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">05 <span class="eyebrow-divider">/</span> A MAP OF CONNECTED IDEAS</div><h2>思想之间，有路可循。</h2></div><p>选一个概念，看哪些人物与它相连。<br>再沿着问题，走进今天的应用。</p></div><div class="connection-layout"><div><div class="thought-map" id="thought-map"></div><p class="map-caption">点击概念，高亮相关人物与连线；点击肖像，阅读人物故事。连线表示本页选取的思想联系，不代表全部贡献或直接师承。手机上以分组关系呈现。</p></div><div class="connection-reading" id="concept-reading" aria-label="当前思想的解释"></div></div><p class="connection-status" id="concept-status" role="status" aria-live="polite" aria-atomic="true"></p></div></section>
-    <section class="applications-section section-space" id="applications"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">06 <span class="eyebrow-divider">/</span> THERMODYNAMICS, STILL AT WORK</div><h2>它今天，用在哪里？</h2></div><p>从厨房的冰箱，到远行的航天器。<br>看见设备，也看见背后的能量路径。</p></div><div class="application-shell"><div class="application-tabs" id="application-tabs" role="tablist" aria-label="选择现代应用"></div><div class="application-panel" id="application-panel" role="tabpanel" tabindex="0"><div class="application-exhibit"><div class="application-exhibit-heading"><span>ENERGY IN MOTION / 能量路径</span><button id="application-motion" type="button" aria-pressed="false">暂停流向示意 Ⅱ</button></div><div id="application-art"></div></div><div class="application-content" id="application-content"></div></div></div><p class="connection-status" id="application-status" role="status" aria-live="polite" aria-atomic="true"></p></div></section>
+    <section class="applications-section section-space" id="applications"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">06 <span class="eyebrow-divider">/</span> THERMODYNAMICS, STILL AT WORK</div><h2>它今天，用在哪里？</h2></div><p>从厨房的冰箱，到远行的航天器。<br>看见设备，也看见背后的能量路径。</p></div><div class="application-shell"><div class="application-tabs" id="application-tabs" role="tablist" aria-label="选择现代应用"></div><div class="application-panel" id="application-panel" role="tabpanel" tabindex="0"><div class="application-exhibit"><div class="application-exhibit-heading"><div class="device-picker" role="group" aria-label="装置视图"><button data-device-view="structure" aria-controls="application-art" aria-pressed="true">结构图</button><button data-device-view="principle" aria-controls="application-art" aria-pressed="false">原理图</button></div><button id="application-motion" type="button" aria-pressed="false">暂停流向示意 Ⅱ</button></div><div id="application-art"></div></div><div class="application-content" id="application-content"></div></div></div><p class="connection-status" id="application-status" role="status" aria-live="polite" aria-atomic="true"></p></div></section>
 
     <section class="closing wrap"><span class="eyebrow">KEEP ASKING QUESTIONS</span><p>科学前进的方式，<br>有时是重新理解一个<span>早已熟悉的问题。</span></p><a href="#laboratory" class="primary-button">带着问题，再试一次 <span aria-hidden="true">↗</span></a><span class="closing-decoration" aria-hidden="true">Q → W</span></section>
   </main>

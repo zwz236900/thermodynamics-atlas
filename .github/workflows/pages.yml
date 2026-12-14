@@ -28,7 +28,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir -p _site
-          cp index.html styles.css depth.css glass.css app.js experiment-models.js laboratory.js hero-engine.js people.js application-diagrams.js connections.css connections.js _site/
+          cp index.html styles.css depth.css glass.css app.js experiment-models.js laboratory.js hero-engine.js people.js application-diagrams.js connections.css exhibits.css connections.js _site/
           cp -R assets _site/assets
           touch _site/.nojekyll
       - name: Upload site
